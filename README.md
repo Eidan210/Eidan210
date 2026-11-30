@@ -111,17 +111,16 @@
   </tr>
 </table>
 
-**También en mi GitHub**
-
-| Proyecto | Qué practica |
-| :--- | :--- |
-| [Taller de bicicletas](https://github.com/Eidan210/TallerBicicletas) | API REST con Spring Boot y PostgreSQL para clientes y reparaciones |
-| [Cafetería con patrones](https://github.com/Eidan210/cafeteria-patrones) | Decorator, Strategy y Observer en Java |
-| [Librería JDBC](https://github.com/Eidan210/libreria-jdbc-mvc) | CRUD con Java 21, JDBC puro y MySQL en MVC + DAO |
-| [Condición de carrera](https://github.com/Eidan210/condicion-de-carrera-java) | Concurrencia en Java: el fallo y su corrección con `synchronized` y `AtomicInteger` |
-| [Buscador de videojuegos](https://github.com/Eidan210/Control-De-Apis-JS) | Consumo de la API de RAWG con un mensaje distinto para cada fallo |
-| [CampusTech v2.0](https://github.com/Eidan210/CampusTech-V2.0-Eidan) | Inventario modular en Python con persistencia en JSON |
-| [Moneda](https://github.com/Eidan210/Moneda) | Registro de gastos en Python con reportes |
+<div>
+<img src="assets/more-header.svg" alt="También en mi GitHub: proyecto y qué practica" width="100%"/>
+<a href="https://github.com/Eidan210/TallerBicicletas"><img src="assets/more-taller.svg" alt="Taller de bicicletas: API REST con Spring Boot y PostgreSQL para clientes y reparaciones" width="100%"/></a>
+<a href="https://github.com/Eidan210/cafeteria-patrones"><img src="assets/more-cafeteria.svg" alt="Cafetería con patrones: Decorator, Strategy y Observer en Java" width="100%"/></a>
+<a href="https://github.com/Eidan210/libreria-jdbc-mvc"><img src="assets/more-jdbc.svg" alt="Librería JDBC: CRUD con Java 21, JDBC puro y MySQL en MVC + DAO" width="100%"/></a>
+<a href="https://github.com/Eidan210/condicion-de-carrera-java"><img src="assets/more-carrera.svg" alt="Condición de carrera: hilos en Java, el fallo y su arreglo con synchronized y AtomicInteger" width="100%"/></a>
+<a href="https://github.com/Eidan210/Control-De-Apis-JS"><img src="assets/more-videojuegos.svg" alt="Buscador de videojuegos: API de RAWG con un mensaje distinto para cada fallo" width="100%"/></a>
+<a href="https://github.com/Eidan210/CampusTech-V2.0-Eidan"><img src="assets/more-campustech.svg" alt="CampusTech v2.0: inventario modular en Python con persistencia en JSON" width="100%"/></a>
+<a href="https://github.com/Eidan210/Moneda"><img src="assets/more-moneda.svg" alt="Moneda: registro de gastos en Python con reportes" width="100%"/></a>
+</div>
 
 <br/>
 
