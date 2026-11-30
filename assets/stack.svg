@@ -1,31 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 284" width="1000" height="284" role="img" aria-labelledby="t">
-  <title id="t">Stack: Python, JavaScript, Java, SQL; MySQL, PostgreSQL, JDBC, Maven, APIs REST, JSON; HTML5, CSS3, DOM; n8n, Google Gemini; Git, GitHub, Docker, Linux, Bash, VS Code, IntelliJ; en formación: Spring Boot, modelado relacional, Scrum</title>
-  <style>text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
-
-    .card { fill: #ffffff; stroke: #d0d7de; }
-    .hl { fill: #eef3ff; stroke: #7AA2F7; }
-    .name { fill: #1f2328; font-size: 16px; font-weight: 700; }
-    .item { fill: #59636e; font-size: 13.5px; }
-    .tag { fill: #59636e; font-size: 13px; font-weight: 600; }
-    .arrow { fill: none; stroke: #8c959f; stroke-width: 2; }
-    .head { fill: #8c959f; }
-    @media (prefers-color-scheme: dark) {
-      .card { fill: #161b22; stroke: #30363d; }
-      .hl { fill: #1a2236; stroke: #7AA2F7; }
-      .name { fill: #f0f6fc; }
-      .item, .tag { fill: #9198a1; }
-      .title { fill: #f0f6fc; }
-      .arrow { stroke: #6e7681; }
-      .head { fill: #6e7681; }
-    }
-
-    .title { fill: #1f2328; font-size: 19px; font-weight: 700; }
-    .chip { fill: #1f2328; font-size: 13.5px; font-weight: 600; }
-    .body { fill: #424a53; font-size: 15px; }
-    @media (prefers-color-scheme: dark) {
-      .title, .chip { fill: #f0f6fc; }
-      .body { fill: #9198a1; }
-    }
-  </style>
-  <g transform="translate(4 4)"><rect class="card" width="324" height="132" rx="14"/><circle cx="28" cy="32" r="7" fill="#E0AF68"/><text class="title" x="46" y="39" style="font-size:18px">Lenguajes</text><rect x="20" y="60" width="72" height="28" rx="14" fill="#E0AF68" fill-opacity=".14" stroke="#E0AF68" stroke-opacity=".6"/><text class="chip" x="56" y="79" text-anchor="middle">Python</text><rect x="100.2" y="60" width="103" height="28" rx="14" fill="#E0AF68" fill-opacity=".14" stroke="#E0AF68" stroke-opacity=".6"/><text class="chip" x="152" y="79" text-anchor="middle">JavaScript</text><rect x="211.2" y="60" width="57" height="28" rx="14" fill="#E0AF68" fill-opacity=".14" stroke="#E0AF68" stroke-opacity=".6"/><text class="chip" x="240" y="79" text-anchor="middle">Java</text><rect x="20" y="96" width="49" height="28" rx="14" fill="#E0AF68" fill-opacity=".14" stroke="#E0AF68" stroke-opacity=".6"/><text class="chip" x="45" y="115" text-anchor="middle">SQL</text></g><g transform="translate(336 4)"><rect class="card" width="324" height="132" rx="14"/><circle cx="28" cy="32" r="7" fill="#7AA2F7"/><text class="title" x="46" y="39" style="font-size:18px">Backend y datos</text><rect x="20" y="60" width="64" height="28" rx="14" fill="#7AA2F7" fill-opacity=".14" stroke="#7AA2F7" stroke-opacity=".6"/><text class="chip" x="52" y="79" text-anchor="middle">MySQL</text><rect x="92.5" y="60" width="103" height="28" rx="14" fill="#7AA2F7" fill-opacity=".14" stroke="#7AA2F7" stroke-opacity=".6"/><text class="chip" x="144" y="79" text-anchor="middle">PostgreSQL</text><rect x="203.5" y="60" width="57" height="28" rx="14" fill="#7AA2F7" fill-opacity=".14" stroke="#7AA2F7" stroke-opacity=".6"/><text class="chip" x="232" y="79" text-anchor="middle">JDBC</text><rect x="20" y="96" width="64" height="28" rx="14" fill="#7AA2F7" fill-opacity=".14" stroke="#7AA2F7" stroke-opacity=".6"/><text class="chip" x="52" y="115" text-anchor="middle">Maven</text><rect x="92.5" y="96" width="95" height="28" rx="14" fill="#7AA2F7" fill-opacity=".14" stroke="#7AA2F7" stroke-opacity=".6"/><text class="chip" x="140" y="115" text-anchor="middle">APIs REST</text><rect x="195.8" y="96" width="57" height="28" rx="14" fill="#7AA2F7" fill-opacity=".14" stroke="#7AA2F7" stroke-opacity=".6"/><text class="chip" x="224" y="115" text-anchor="middle">JSON</text></g><g transform="translate(668 4)"><rect class="card" width="324" height="132" rx="14"/><circle cx="28" cy="32" r="7" fill="#F7768E"/><text class="title" x="46" y="39" style="font-size:18px">Frontend</text><rect x="20" y="60" width="64" height="28" rx="14" fill="#F7768E" fill-opacity=".14" stroke="#F7768E" stroke-opacity=".6"/><text class="chip" x="52" y="79" text-anchor="middle">HTML5</text><rect x="92.5" y="60" width="57" height="28" rx="14" fill="#F7768E" fill-opacity=".14" stroke="#F7768E" stroke-opacity=".6"/><text class="chip" x="121" y="79" text-anchor="middle">CSS3</text><rect x="157.3" y="60" width="134" height="28" rx="14" fill="#F7768E" fill-opacity=".14" stroke="#F7768E" stroke-opacity=".6"/><text class="chip" x="224" y="79" text-anchor="middle">Grid · Flexbox</text><rect x="20" y="96" width="49" height="28" rx="14" fill="#F7768E" fill-opacity=".14" stroke="#F7768E" stroke-opacity=".6"/><text class="chip" x="45" y="115" text-anchor="middle">DOM</text><rect x="77.1" y="96" width="103" height="28" rx="14" fill="#F7768E" fill-opacity=".14" stroke="#F7768E" stroke-opacity=".6"/><text class="chip" x="129" y="115" text-anchor="middle">Responsive</text></g><g transform="translate(4 148)"><rect class="card" width="324" height="132" rx="14"/><circle cx="28" cy="32" r="7" fill="#BB9AF7"/><text class="title" x="46" y="39" style="font-size:18px">Automatización e IA</text><rect x="20" y="60" width="49" height="28" rx="14" fill="#BB9AF7" fill-opacity=".14" stroke="#BB9AF7" stroke-opacity=".6"/><text class="chip" x="45" y="79" text-anchor="middle">n8n</text><rect x="77.1" y="60" width="126" height="28" rx="14" fill="#BB9AF7" fill-opacity=".14" stroke="#BB9AF7" stroke-opacity=".6"/><text class="chip" x="140" y="79" text-anchor="middle">Google Gemini</text><rect x="20" y="96" width="149" height="28" rx="14" fill="#BB9AF7" fill-opacity=".14" stroke="#BB9AF7" stroke-opacity=".6"/><text class="chip" x="95" y="115" text-anchor="middle">Telegram Bot API</text><rect x="177.2" y="96" width="95" height="28" rx="14" fill="#BB9AF7" fill-opacity=".14" stroke="#BB9AF7" stroke-opacity=".6"/><text class="chip" x="225" y="115" text-anchor="middle">Gmail API</text></g><g transform="translate(336 148)"><rect class="card" width="324" height="132" rx="14"/><circle cx="28" cy="32" r="7" fill="#9ECE6A"/><text class="title" x="46" y="39" style="font-size:18px">Entorno</text><rect x="20" y="60" width="49" height="28" rx="14" fill="#9ECE6A" fill-opacity=".14" stroke="#9ECE6A" stroke-opacity=".6"/><text class="chip" x="45" y="79" text-anchor="middle">Git</text><rect x="77.1" y="60" width="72" height="28" rx="14" fill="#9ECE6A" fill-opacity=".14" stroke="#9ECE6A" stroke-opacity=".6"/><text class="chip" x="113" y="79" text-anchor="middle">GitHub</text><rect x="157.3" y="60" width="72" height="28" rx="14" fill="#9ECE6A" fill-opacity=".14" stroke="#9ECE6A" stroke-opacity=".6"/><text class="chip" x="193" y="79" text-anchor="middle">Docker</text><rect x="237.5" y="60" width="64" height="28" rx="14" fill="#9ECE6A" fill-opacity=".14" stroke="#9ECE6A" stroke-opacity=".6"/><text class="chip" x="270" y="79" text-anchor="middle">Linux</text><rect x="20" y="96" width="57" height="28" rx="14" fill="#9ECE6A" fill-opacity=".14" stroke="#9ECE6A" stroke-opacity=".6"/><text class="chip" x="48" y="115" text-anchor="middle">Bash</text><rect x="84.8" y="96" width="80" height="28" rx="14" fill="#9ECE6A" fill-opacity=".14" stroke="#9ECE6A" stroke-opacity=".6"/><text class="chip" x="125" y="115" text-anchor="middle">VS Code</text><rect x="172.7" y="96" width="88" height="28" rx="14" fill="#9ECE6A" fill-opacity=".14" stroke="#9ECE6A" stroke-opacity=".6"/><text class="chip" x="216" y="115" text-anchor="middle">IntelliJ</text></g><g transform="translate(668 148)"><rect class="card" width="324" height="132" rx="14"/><circle cx="28" cy="32" r="7" fill="#7DCFFF"/><text class="title" x="46" y="39" style="font-size:18px">En formación activa</text><rect x="20" y="60" width="111" height="28" rx="14" fill="#7DCFFF" fill-opacity=".14" stroke="#7DCFFF" stroke-opacity=".6" stroke-dasharray="4 3"/><text class="chip" x="75" y="79" text-anchor="middle">Spring Boot</text><rect x="20" y="96" width="172" height="28" rx="14" fill="#7DCFFF" fill-opacity=".14" stroke="#7DCFFF" stroke-opacity=".6" stroke-dasharray="4 3"/><text class="chip" x="106" y="115" text-anchor="middle">Modelado relacional</text><rect x="200.3" y="96" width="64" height="28" rx="14" fill="#7DCFFF" fill-opacity=".14" stroke="#7DCFFF" stroke-opacity=".6" stroke-dasharray="4 3"/><text class="chip" x="233" y="115" text-anchor="middle">Scrum</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="100%" role="img" aria-label="Lenguajes: Java, Python, JavaScript, TypeScript, SQL; Backend: Spring Boot, JPA, JDBC, FastAPI, Express, APIs REST, Maven, Gradle; Datos: MySQL, PostgreSQL, JSON; Frontend: HTML5, CSS3, Grid · Flexbox, DOM, Responsive; Automatización e IA: n8n, Google Gemini, Telegram Bot API, Gmail API; Entorno: Git, GitHub, Docker, Linux, Bash, Postman, VS Code, IntelliJ; En formación: Modelado relacional, Scrum">
+<style>.mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }</style>
+<rect width="900" height="310" rx="12" fill="#141413"/>
+<text x="24" y="33.5" class="mono" font-size="12.5" fill="#D97757" font-weight="700">Lenguajes</text>
+<rect x="214" y="16" width="49.28" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="238.64" y="33.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Java</text>
+<rect x="271.28" y="16" width="63.92" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="303.24" y="33.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Python</text>
+<rect x="343.2" y="16" width="93.2" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="389.8" y="33.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">JavaScript</text>
+<rect x="444.4" y="16" width="93.2" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="491" y="33.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">TypeScript</text>
+<rect x="545.6" y="16" width="41.96" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="566.58" y="33.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">SQL</text>
+<line x1="24" y1="50" x2="876" y2="50" stroke="#2E2A27"/>
+<text x="24" y="75.5" class="mono" font-size="12.5" fill="#D97757" font-weight="700">Backend</text>
+<rect x="214" y="58" width="100.52" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="264.26" y="75.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Spring Boot</text>
+<rect x="322.52" y="58" width="41.96" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="343.5" y="75.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">JPA</text>
+<rect x="372.48" y="58" width="49.28" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="397.12" y="75.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">JDBC</text>
+<rect x="429.76" y="58" width="71.24" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="465.38" y="75.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">FastAPI</text>
+<rect x="509" y="58" width="71.24" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="544.62" y="75.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Express</text>
+<rect x="588.24" y="58" width="85.88" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="631.18" y="75.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">APIs REST</text>
+<rect x="682.12" y="58" width="56.6" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="710.42" y="75.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Maven</text>
+<rect x="746.72" y="58" width="63.92" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="778.68" y="75.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Gradle</text>
+<line x1="24" y1="92" x2="876" y2="92" stroke="#2E2A27"/>
+<text x="24" y="117.5" class="mono" font-size="12.5" fill="#D97757" font-weight="700">Datos</text>
+<rect x="214" y="100" width="56.6" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="242.3" y="117.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">MySQL</text>
+<rect x="278.6" y="100" width="93.2" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="325.2" y="117.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">PostgreSQL</text>
+<rect x="379.8" y="100" width="49.28" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="404.44" y="117.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">JSON</text>
+<line x1="24" y1="134" x2="876" y2="134" stroke="#2E2A27"/>
+<text x="24" y="159.5" class="mono" font-size="12.5" fill="#D97757" font-weight="700">Frontend</text>
+<rect x="214" y="142" width="56.6" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="242.3" y="159.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">HTML5</text>
+<rect x="278.6" y="142" width="49.28" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="303.24" y="159.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">CSS3</text>
+<rect x="335.88" y="142" width="122.48" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="397.12" y="159.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Grid · Flexbox</text>
+<rect x="466.36" y="142" width="41.96" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="487.34" y="159.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">DOM</text>
+<rect x="516.32" y="142" width="93.2" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="562.92" y="159.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Responsive</text>
+<line x1="24" y1="176" x2="876" y2="176" stroke="#2E2A27"/>
+<text x="24" y="201.5" class="mono" font-size="12.5" fill="#D97757" font-weight="700">Automatización e IA</text>
+<rect x="214" y="184" width="41.96" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="234.98" y="201.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">n8n</text>
+<rect x="263.96" y="184" width="115.16" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="321.54" y="201.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Google Gemini</text>
+<rect x="387.12" y="184" width="137.12" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="455.68" y="201.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Telegram Bot API</text>
+<rect x="532.24" y="184" width="85.88" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="575.18" y="201.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Gmail API</text>
+<line x1="24" y1="218" x2="876" y2="218" stroke="#2E2A27"/>
+<text x="24" y="243.5" class="mono" font-size="12.5" fill="#D97757" font-weight="700">Entorno</text>
+<rect x="214" y="226" width="41.96" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="234.98" y="243.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Git</text>
+<rect x="263.96" y="226" width="63.92" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="295.92" y="243.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">GitHub</text>
+<rect x="335.88" y="226" width="63.92" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="367.84" y="243.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Docker</text>
+<rect x="407.8" y="226" width="56.6" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="436.1" y="243.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Linux</text>
+<rect x="472.4" y="226" width="49.28" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="497.04" y="243.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Bash</text>
+<rect x="529.68" y="226" width="71.24" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="565.3" y="243.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Postman</text>
+<rect x="608.92" y="226" width="71.24" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="644.54" y="243.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">VS Code</text>
+<rect x="688.16" y="226" width="78.56" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="727.44" y="243.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">IntelliJ</text>
+<line x1="24" y1="260" x2="876" y2="260" stroke="#2E2A27"/>
+<text x="24" y="285.5" class="mono" font-size="12.5" fill="#D97757" font-weight="700">En formación</text>
+<rect x="214" y="268" width="159.08" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="293.54" y="285.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Modelado relacional</text>
+<rect x="381.08" y="268" width="56.6" height="26" rx="6" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="409.38" y="285.5" class="mono" font-size="12" fill="#F4F3EE" text-anchor="middle">Scrum</text>
 </svg>

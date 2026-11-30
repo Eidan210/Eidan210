@@ -6,14 +6,15 @@
 
 <br/>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-24283B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-3-24283B?style=for-the-badge&logo=python&logoColor=7AA2F7)
-![Java](https://img.shields.io/badge/Java-21-24283B?style=for-the-badge&logo=openjdk&logoColor=E0AF68)
-![n8n](https://img.shields.io/badge/n8n-automatización-24283B?style=for-the-badge&logo=n8n&logoColor=EA4B71)
-![SQL](https://img.shields.io/badge/SQL-MySQL_·_PostgreSQL-24283B?style=for-the-badge&logo=mysql&logoColor=7DCFFF)
+![Java](https://img.shields.io/badge/Java-21+-1C1B1A?style=for-the-badge&logo=openjdk&logoColor=D97757)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-API_REST-1C1B1A?style=for-the-badge&logo=springboot&logoColor=D97757)
+![Python](https://img.shields.io/badge/Python-3-1C1B1A?style=for-the-badge&logo=python&logoColor=D97757)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-1C1B1A?style=for-the-badge&logo=javascript&logoColor=D97757)
+![n8n](https://img.shields.io/badge/n8n-automatización-1C1B1A?style=for-the-badge&logo=n8n&logoColor=D97757)
+![SQL](https://img.shields.io/badge/SQL-MySQL_·_PostgreSQL-1C1B1A?style=for-the-badge&logo=postgresql&logoColor=D97757)
 
 **Construyo aplicaciones que funcionan de punta a punta y automatizo lo que antes se hacía a mano.**<br/>
-<sub>Todo lo que digo que sé, está publicado como código.</sub>
+<sub>Floridablanca, Colombia · Disponible para mi primer rol junior</sub>
 
 <a href="#sobre-mi">Sobre mí</a> ·
 <a href="#destacado">Destacado</a> ·
@@ -29,7 +30,7 @@
 <a id="sobre-mi"></a>
 <img src="assets/section-sobre-mi.svg" alt="01 · Sobre mí" width="100%"/>
 
-<img src="assets/about.svg" alt="Qué hago: aplicaciones de punta a punta con JavaScript, Python y Java, y automatización con n8n. Cómo aprendo: en Campuslands, entregando software. Qué busco: mi primer rol como desarrollador junior." width="100%"/>
+<img src="assets/about.svg" alt="Qué hago: APIs y aplicaciones de punta a punta con Java, Python y JavaScript, y automatización con n8n. Cómo aprendo: en Campuslands, entregando software. Qué busco: mi primer rol como desarrollador junior. Ahora profundizo en Spring Boot, JPA, bases de datos relacionales y Scrum." width="100%"/>
 
 <br/><br/>
 
@@ -46,17 +47,17 @@
 
 <img src="assets/featured-flow.svg" alt="CV en PDF → n8n extrae el texto → Gemini puntúa contra la vacante → si supera el umbral, aviso a RRHH y decide una persona; si no, queda registrado con el motivo" width="100%"/>
 
-<img src="assets/featured-pillars.svg" alt="Problema, solución y criterio del proyecto" width="100%"/>
+<img src="assets/featured-pillars.svg" alt="Problema: la criba manual consume días. Solución: extracción, evaluación con IA y notificación. Criterio: decide una persona." width="100%"/>
 
 <div align="center">
 
-![n8n](https://img.shields.io/badge/n8n-24283B?style=flat-square&logo=n8n&logoColor=EA4B71)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-24283B?style=flat-square&logo=googlegemini&logoColor=8E75B2)
-![JavaScript](https://img.shields.io/badge/JavaScript-24283B?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Gmail API](https://img.shields.io/badge/Gmail_API-24283B?style=flat-square&logo=gmail&logoColor=D14836)
-![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-24283B?style=flat-square&logo=telegram&logoColor=26A5E4)
+![n8n](https://img.shields.io/badge/n8n-1C1B1A?style=flat-square&logo=n8n&logoColor=D97757)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-1C1B1A?style=flat-square&logo=googlegemini&logoColor=D97757)
+![JavaScript](https://img.shields.io/badge/JavaScript-1C1B1A?style=flat-square&logo=javascript&logoColor=D97757)
+![Gmail API](https://img.shields.io/badge/Gmail_API-1C1B1A?style=flat-square&logo=gmail&logoColor=D97757)
+![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-1C1B1A?style=flat-square&logo=telegram&logoColor=D97757)
 
-<a href="https://github.com/Eidan210/Proyecto_n8n"><img src="https://img.shields.io/badge/Ver_el_código_→-7AA2F7?style=for-the-badge&logo=github&logoColor=0D0F14" alt="Ver el código del proyecto"/></a>
+<a href="https://github.com/Eidan210/Proyecto_n8n"><img src="https://img.shields.io/badge/Ver_el_código_→-D97757?style=for-the-badge&logo=github&logoColor=141413" alt="Ver el código del proyecto"/></a>
 
 </div>
 
@@ -68,54 +69,66 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Eidan210/Frescura-Total-Proyecto-Java"><img src="assets/project-erp.svg" alt="erp" width="100%" /></a>
+      <a href="https://github.com/Eidan210/Campus-Libreria"><img src="assets/project-libreria.svg" alt="Campus Librería API" width="100%" /></a>
+      <p>API REST de una librería: gestión de libros, préstamos y devoluciones, con validación, errores 404/409, documentación OpenAPI y colección de Postman.</p>
+      <p><img src="https://img.shields.io/badge/Java_25-1C1B1A?style=flat-square&logo=openjdk&logoColor=D97757" alt="Java 25" /> <img src="https://img.shields.io/badge/Spring_Boot-1C1B1A?style=flat-square&logo=springboot&logoColor=D97757" alt="Spring Boot" /> <img src="https://img.shields.io/badge/MySQL-1C1B1A?style=flat-square&logo=mysql&logoColor=D97757" alt="MySQL" /></p>
+      <p><a href="https://github.com/Eidan210/Campus-Libreria"><b>Código</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Eidan210/Mini-Hackaton-Grupo-Los-Bots"><img src="assets/project-campuscontrol.svg" alt="CampusControl" width="100%" /></a>
+      <p>Hackatón de Campuslands: reservas de espacios, préstamo de equipos e incidencias que una IA clasifica y prioriza. Fui <b>líder técnico</b>: backend, base de datos y reglas de negocio.</p>
+      <p><img src="https://img.shields.io/badge/Node.js-1C1B1A?style=flat-square&logo=nodedotjs&logoColor=D97757" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-1C1B1A?style=flat-square&logo=express&logoColor=D97757" alt="Express" /> <img src="https://img.shields.io/badge/PostgreSQL-1C1B1A?style=flat-square&logo=postgresql&logoColor=D97757" alt="PostgreSQL" /></p>
+      <p><a href="https://github.com/Eidan210/Mini-Hackaton-Grupo-Los-Bots"><b>Código</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Eidan210/Frescura-Total-Proyecto-Java"><img src="assets/project-erp.svg" alt="ERP Frescura Total" width="100%" /></a>
       <p>ERP de consola para una bodega de alimentos. Me encargué del <b>módulo de inventario</b>: salida FEFO, cuarentena, inspección de calidad, mermas y trazabilidad de lotes.</p>
-      <p><img src="https://img.shields.io/badge/Java_21-24283B?style=flat-square&logo=openjdk&logoColor=E0AF68" alt="Java 21" /> <img src="https://img.shields.io/badge/Maven-24283B?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" /> <img src="https://img.shields.io/badge/MySQL-24283B?style=flat-square&logo=mysql&logoColor=7DCFFF" alt="MySQL" /></p>
+      <p><img src="https://img.shields.io/badge/Java_21-1C1B1A?style=flat-square&logo=openjdk&logoColor=D97757" alt="Java 21" /> <img src="https://img.shields.io/badge/Maven-1C1B1A?style=flat-square&logo=apachemaven&logoColor=D97757" alt="Maven" /> <img src="https://img.shields.io/badge/MySQL-1C1B1A?style=flat-square&logo=mysql&logoColor=D97757" alt="MySQL" /></p>
       <p><a href="https://github.com/Eidan210/Frescura-Total-Proyecto-Java"><b>Código</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Eidan210/Proyecto-Automatizacion-mym"><img src="assets/project-mym.svg" alt="mym" width="100%" /></a>
+      <a href="https://github.com/Eidan210/Proyecto-Automatizacion-mym"><img src="assets/project-mym.svg" alt="Mym Designsx" width="100%" /></a>
       <p>Tienda de prendas personalizables: catálogo con filtros, personalizador, carrito con IVA y checkout que envía el recibo al cliente.</p>
-      <p><img src="https://img.shields.io/badge/JS_vanilla-24283B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JS vanilla" /> <img src="https://img.shields.io/badge/n8n-24283B?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" /> <img src="https://img.shields.io/badge/PostgreSQL-24283B?style=flat-square&logo=postgresql&logoColor=7DCFFF" alt="PostgreSQL" /></p>
+      <p><img src="https://img.shields.io/badge/JS_vanilla-1C1B1A?style=flat-square&logo=javascript&logoColor=D97757" alt="JS vanilla" /> <img src="https://img.shields.io/badge/n8n-1C1B1A?style=flat-square&logo=n8n&logoColor=D97757" alt="n8n" /> <img src="https://img.shields.io/badge/PostgreSQL-1C1B1A?style=flat-square&logo=postgresql&logoColor=D97757" alt="PostgreSQL" /></p>
       <p><a href="https://github.com/Eidan210/Proyecto-Automatizacion-mym"><b>Código</b></a> &nbsp;·&nbsp; <a href="https://eidan210.github.io/Proyecto-Automatizacion-mym/"><b>Demo ↗</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Eidan210/portafolio-junior"><img src="assets/project-portafolio.svg" alt="portafolio" width="100%" /></a>
-      <p>Sitio estático sin dependencias ni build, mobile-first y accesible (WCAG AA).</p>
-      <p><img src="https://img.shields.io/badge/HTML5-24283B?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-24283B?style=flat-square&logo=css&logoColor=7AA2F7" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-24283B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></p>
+      <a href="https://github.com/Eidan210/portafolio-junior"><img src="assets/project-portafolio.svg" alt="Portafolio Buddy" width="100%" /></a>
+      <p>Mi portafolio: una mascota recorre la página con el scroll y terminales en vivo ejecutan código de mis repos en el navegador. Despliegue con GitHub Actions.</p>
+      <p><img src="https://img.shields.io/badge/React-1C1B1A?style=flat-square&logo=react&logoColor=D97757" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-1C1B1A?style=flat-square&logo=typescript&logoColor=D97757" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-1C1B1A?style=flat-square&logo=vite&logoColor=D97757" alt="Vite" /> <img src="https://img.shields.io/badge/Tailwind_CSS-1C1B1A?style=flat-square&logo=tailwindcss&logoColor=D97757" alt="Tailwind CSS" /></p>
       <p><a href="https://github.com/Eidan210/portafolio-junior"><b>Código</b></a> &nbsp;·&nbsp; <a href="https://eidan210.github.io/portafolio-junior/"><b>Demo ↗</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Eidan210/Control-De-Apis-JS"><img src="assets/project-apis.svg" alt="apis" width="100%" /></a>
-      <p>Cliente web sobre la API de RAWG con un mensaje de error distinto para cada caso de fallo, en vez de uno genérico.</p>
-      <p><img src="https://img.shields.io/badge/JavaScript-24283B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/Fetch_API-24283B?style=flat-square" alt="Fetch API" /></p>
-      <p><a href="https://github.com/Eidan210/Control-De-Apis-JS"><b>Código</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Eidan210/CampusTech-V2.0-Eidan"><img src="assets/project-campustech.svg" alt="campustech" width="100%" /></a>
-      <p>Inventario tecnológico en cinco módulos con persistencia en JSON. Reescritura modular de una primera versión monolítica.</p>
-      <p><img src="https://img.shields.io/badge/Python-24283B?style=flat-square&logo=python&logoColor=7AA2F7" alt="Python" /> <img src="https://img.shields.io/badge/JSON-24283B?style=flat-square&logo=json&logoColor=99A1B3" alt="JSON" /></p>
-      <p><a href="https://github.com/Eidan210/CampusTech-V2.0-Eidan"><b>Código</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Eidan210/Moneda"><img src="assets/project-moneda.svg" alt="moneda" width="100%" /></a>
-      <p>Registro de gastos con totales diarios, semanales y mensuales, en seis módulos independientes.</p>
-      <p><img src="https://img.shields.io/badge/Python-24283B?style=flat-square&logo=python&logoColor=7AA2F7" alt="Python" /> <img src="https://img.shields.io/badge/JSON-24283B?style=flat-square&logo=json&logoColor=99A1B3" alt="JSON" /></p>
-      <p><a href="https://github.com/Eidan210/Moneda"><b>Código</b></a></p>
+      <a href="https://github.com/Eidan210/JWT"><img src="assets/project-jwt.svg" alt="Campus API segura" width="100%" /></a>
+      <p>API REST con registro, inicio de sesión y rutas protegidas con JWT; contraseñas hasheadas con Argon2. Proyecto educativo con usuarios en memoria.</p>
+      <p><img src="https://img.shields.io/badge/Python-1C1B1A?style=flat-square&logo=python&logoColor=D97757" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-1C1B1A?style=flat-square&logo=fastapi&logoColor=D97757" alt="FastAPI" /> <img src="https://img.shields.io/badge/JWT-1C1B1A?style=flat-square&logo=jsonwebtokens&logoColor=D97757" alt="JWT" /></p>
+      <p><a href="https://github.com/Eidan210/JWT"><b>Código</b></a></p>
     </td>
   </tr>
 </table>
+
+**También en mi GitHub**
+
+| Proyecto | Qué practica |
+| :--- | :--- |
+| [Taller de bicicletas](https://github.com/Eidan210/TallerBicicletas) | API REST con Spring Boot y PostgreSQL para clientes y reparaciones |
+| [Cafetería con patrones](https://github.com/Eidan210/cafeteria-patrones) | Decorator, Strategy y Observer en Java |
+| [Librería JDBC](https://github.com/Eidan210/libreria-jdbc-mvc) | CRUD con Java 21, JDBC puro y MySQL en MVC + DAO |
+| [Condición de carrera](https://github.com/Eidan210/condicion-de-carrera-java) | Concurrencia en Java: el fallo y su corrección con `synchronized` y `AtomicInteger` |
+| [Buscador de videojuegos](https://github.com/Eidan210/Control-De-Apis-JS) | Consumo de la API de RAWG con un mensaje distinto para cada fallo |
+| [CampusTech v2.0](https://github.com/Eidan210/CampusTech-V2.0-Eidan) | Inventario modular en Python con persistencia en JSON |
+| [Moneda](https://github.com/Eidan210/Moneda) | Registro de gastos en Python con reportes |
 
 <br/>
 
 <a id="stack"></a>
 <img src="assets/section-stack.svg" alt="04 · Stack técnico" width="100%"/>
 
-<img src="assets/stack.svg" alt="Lenguajes: Python, JavaScript, Java, SQL. Backend y datos: MySQL, PostgreSQL, JDBC, Maven, APIs REST, JSON. Frontend: HTML5, CSS3, DOM. Automatización e IA: n8n, Google Gemini. Entorno: Git, GitHub, Docker, Linux, Bash, VS Code, IntelliJ. En formación: Spring Boot, modelado relacional, Scrum." width="100%"/>
+<img src="assets/stack.svg" alt="Lenguajes: Java, Python, JavaScript, TypeScript, SQL. Backend: Spring Boot, JPA, JDBC, FastAPI, Express, APIs REST, Maven, Gradle. Datos: MySQL, PostgreSQL, JSON. Frontend: HTML5, CSS3, Grid, Flexbox, DOM, diseño responsive. Automatización e IA: n8n, Google Gemini, Telegram Bot API, Gmail API. Entorno: Git, GitHub, Docker, Linux, Bash, Postman, VS Code, IntelliJ. En formación: modelado relacional y Scrum." width="100%"/>
 
 <br/><br/>
 
@@ -133,13 +146,13 @@
 
 <br/>
 
-**El canal más rápido es el correo. Respondo el mismo día.**
+**El canal más rápido es el correo. Respondo en menos de 24 h.**
 
 <br/>
 
-<a href="mailto:eidanalexander210@gmail.com"><img src="https://img.shields.io/badge/Correo-eidanalexander210@gmail.com-24283B?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Correo"/></a>
-<a href="https://eidan210.github.io/portafolio-junior/"><img src="https://img.shields.io/badge/Portafolio-eidan210.github.io-24283B?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" alt="Portafolio"/></a>
-<a href="https://github.com/Eidan210"><img src="https://img.shields.io/badge/GitHub-Eidan210-24283B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:eidanalexander210@gmail.com"><img src="https://img.shields.io/badge/Correo-eidanalexander210@gmail.com-1C1B1A?style=for-the-badge&logo=gmail&logoColor=D97757" alt="Correo"/></a>
+<a href="https://eidan210.github.io/portafolio-junior/"><img src="https://img.shields.io/badge/Portafolio-eidan210.github.io-1C1B1A?style=for-the-badge&logo=googlechrome&logoColor=D97757" alt="Portafolio"/></a>
+<a href="https://github.com/Eidan210"><img src="https://img.shields.io/badge/GitHub-Eidan210-1C1B1A?style=for-the-badge&logo=github&logoColor=D97757" alt="GitHub"/></a>
 
 <br/><br/>
 
