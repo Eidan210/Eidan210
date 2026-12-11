@@ -1,0 +1,38 @@
+name: Ritmo de construcción
+
+# Regenera el calendario de contribuciones del README y lo publica en la rama "output".
+on:
+  schedule:
+    - cron: "0 5 * * *" # todos los días a las 00:00 de Colombia
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/ritmo.py
+      - .github/workflows/ritmo.yml
+
+permissions:
+  contents: write
+
+jobs:
+  ritmo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generar ritmo.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/ritmo.py --user "${{ github.repository_owner }}" --out dist/ritmo.svg
+
+      - name: Publicar en la rama output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ritmo.svg
+          git commit -q -m "chore: actualiza ritmo.svg"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" output

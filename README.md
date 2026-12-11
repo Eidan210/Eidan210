@@ -19,9 +19,10 @@
 <a href="#sobre-mi"><img src="https://img.shields.io/badge/01-Sobre_mí-1C1B1A?style=for-the-badge&labelColor=D97757" alt="01 · Sobre mí"/></a>
 <a href="#destacado"><img src="https://img.shields.io/badge/02-Destacado-1C1B1A?style=for-the-badge&labelColor=D97757" alt="02 · Destacado"/></a>
 <a href="#proyectos"><img src="https://img.shields.io/badge/03-Proyectos-1C1B1A?style=for-the-badge&labelColor=D97757" alt="03 · Proyectos"/></a>
-<a href="#stack"><img src="https://img.shields.io/badge/04-Stack-1C1B1A?style=for-the-badge&labelColor=D97757" alt="04 · Stack"/></a>
-<a href="#metodo"><img src="https://img.shields.io/badge/05-Cómo_trabajo-1C1B1A?style=for-the-badge&labelColor=D97757" alt="05 · Cómo trabajo"/></a>
-<a href="#contacto"><img src="https://img.shields.io/badge/06-Contacto-1C1B1A?style=for-the-badge&labelColor=D97757" alt="06 · Contacto"/></a>
+<a href="#ritmo"><img src="https://img.shields.io/badge/04-Ritmo-1C1B1A?style=for-the-badge&labelColor=D97757" alt="04 · Ritmo"/></a>
+<a href="#stack"><img src="https://img.shields.io/badge/05-Stack-1C1B1A?style=for-the-badge&labelColor=D97757" alt="05 · Stack"/></a>
+<a href="#metodo"><img src="https://img.shields.io/badge/06-Cómo_trabajo-1C1B1A?style=for-the-badge&labelColor=D97757" alt="06 · Cómo trabajo"/></a>
+<a href="#contacto"><img src="https://img.shields.io/badge/07-Contacto-1C1B1A?style=for-the-badge&labelColor=D97757" alt="07 · Contacto"/></a>
 
 </div>
 
@@ -30,7 +31,9 @@
 <a id="sobre-mi"></a>
 <img src="assets/section-sobre-mi.svg" alt="01 · Sobre mí" width="100%"/>
 
-<img src="assets/about.svg" alt="Qué hago: APIs y aplicaciones de punta a punta con Java, Python y JavaScript, y automatización con n8n. Cómo aprendo: en Campuslands, entregando software. Qué busco: mi primer rol como desarrollador junior. Ahora profundizo en Spring Boot, JPA, bases de datos relacionales y Scrum." width="100%"/>
+<img src="assets/about.svg" alt="Qué hago: APIs y aplicaciones de punta a punta con Java, Python y JavaScript, y automatización con n8n. Cómo aprendo: en Campuslands, entregando software. Qué busco: mi primer rol como desarrollador junior. Ahora profundizo en Spring Boot, Spring Security, microservicios, Docker y Scrum." width="100%"/>
+
+<img src="assets/hitos.svg" alt="Hitos: nota 98 en el proyecto del filtro de Spring Boot; certificado de 80 horas en Desarrollo de Software con Python apoyado por IA (Eurecat Academy); inglés B2 certificado." width="100%"/>
 
 <br/><br/>
 
@@ -109,10 +112,25 @@
       <p><a href="https://github.com/Eidan210/JWT"><img src="https://img.shields.io/badge/Código-D97757?style=for-the-badge&logo=github&logoColor=141413" alt="Ver el código de Campus API segura"/></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Eidan210/campustech-workshops-hub"><img src="assets/project-campustech.svg" alt="CampusTech Hub" width="100%" /></a>
+      <p>Proyecto del filtro de Spring Boot, en equipo de cuatro: plataforma para publicar talleres e inscribirse con cupos en tiempo real, roles ADMIN y USER, y JWT. Mi parte fue <b>talleres e inscripciones</b>. Nota final: <b>98</b>.</p>
+      <p><img src="https://img.shields.io/badge/Java_21-1C1B1A?style=flat-square&logo=openjdk&logoColor=D97757" alt="Java 21" /> <img src="https://img.shields.io/badge/Spring_Boot-1C1B1A?style=flat-square&logo=springboot&logoColor=D97757" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-1C1B1A?style=flat-square&logo=postgresql&logoColor=D97757" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/JWT-1C1B1A?style=flat-square&logo=jsonwebtokens&logoColor=D97757" alt="JWT" /></p>
+      <p><a href="https://github.com/Eidan210/campustech-workshops-hub"><img src="https://img.shields.io/badge/Código-D97757?style=for-the-badge&logo=github&logoColor=141413" alt="Ver el código de CampusTech Hub"/></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Eidan210/DinamicIsland/tree/michi-notch"><img src="assets/project-notch.svg" alt="Notch, isla dinámica para Windows" width="100%" /></a>
+      <p>Proyecto personal: la isla dinámica del iPhone en el borde de la pantalla de Windows 11, con música y letra sincronizada, Focus, IA, portapapeles y avisos en vivo.</p>
+      <p><img src="https://img.shields.io/badge/Electron-1C1B1A?style=flat-square&logo=electron&logoColor=D97757" alt="Electron" /> <img src="https://img.shields.io/badge/JavaScript-1C1B1A?style=flat-square&logo=javascript&logoColor=D97757" alt="JavaScript" /> <img src="https://img.shields.io/badge/C%23-1C1B1A?style=flat-square&logo=dotnet&logoColor=D97757" alt="C#" /> <img src="https://img.shields.io/badge/Node.js-1C1B1A?style=flat-square&logo=nodedotjs&logoColor=D97757" alt="Node.js" /></p>
+      <p><a href="https://github.com/Eidan210/DinamicIsland/tree/michi-notch"><img src="https://img.shields.io/badge/Código-D97757?style=for-the-badge&logo=github&logoColor=141413" alt="Ver el código de Notch"/></a></p>
+    </td>
+  </tr>
 </table>
 
 <div>
 <img src="assets/more-header.svg" alt="También en mi GitHub: proyecto y qué practica" width="100%"/>
+<a href="https://github.com/Eidan210/Aplicativo-de-videos"><img src="assets/more-streamcampus.svg" alt="StreamCampus: API REST de videos con canales, playlists y suscripciones" width="100%"/></a>
 <a href="https://github.com/Eidan210/TallerBicicletas"><img src="assets/more-taller.svg" alt="Taller de bicicletas: API REST con Spring Boot y PostgreSQL para clientes y reparaciones" width="100%"/></a>
 <a href="https://github.com/Eidan210/cafeteria-patrones"><img src="assets/more-cafeteria.svg" alt="Cafetería con patrones: Decorator, Strategy y Observer en Java" width="100%"/></a>
 <a href="https://github.com/Eidan210/libreria-jdbc-mvc"><img src="assets/more-jdbc.svg" alt="Librería JDBC: CRUD con Java 21, JDBC puro y MySQL en MVC + DAO" width="100%"/></a>
@@ -120,26 +138,34 @@
 <a href="https://github.com/Eidan210/Control-De-Apis-JS"><img src="assets/more-videojuegos.svg" alt="Buscador de videojuegos: API de RAWG con un mensaje distinto para cada fallo" width="100%"/></a>
 <a href="https://github.com/Eidan210/CampusTech-V2.0-Eidan"><img src="assets/more-campustech.svg" alt="CampusTech v2.0: inventario modular en Python con persistencia en JSON" width="100%"/></a>
 <a href="https://github.com/Eidan210/Moneda"><img src="assets/more-moneda.svg" alt="Moneda: registro de gastos en Python con reportes" width="100%"/></a>
+<a href="https://github.com/Eidan210/ASOGASINGA"><img src="assets/more-asogasinga.svg" alt="ASOGASINGA: MySQL con procedimientos, funciones, triggers y eventos" width="100%"/></a>
 </div>
 
 <br/>
 
-<a id="stack"></a>
-<img src="assets/section-stack.svg" alt="04 · Stack técnico" width="100%"/>
+<a id="ritmo"></a>
+<img src="assets/section-ritmo.svg" alt="04 · Ritmo de construcción" width="100%"/>
 
-<img src="assets/stack.svg" alt="Lenguajes: Java 25, Python, JavaScript, TypeScript, SQL. Backend: Spring Boot, JPA, JDBC, FastAPI, Express, APIs REST, Maven, Gradle. Datos: MySQL, PostgreSQL, JSON. Frontend: HTML5, CSS3, Grid, Flexbox, DOM, diseño responsive. Automatización e IA: n8n, Google Gemini, Telegram Bot API, Gmail API. Entorno: Git, GitHub, Docker, Linux, Bash, Postman, VS Code, IntelliJ. En formación: modelado relacional y Scrum." width="100%"/>
+<img src="https://raw.githubusercontent.com/Eidan210/Eidan210/output/ritmo.svg" alt="Calendario de mis contribuciones públicas en GitHub del último año y pulso de las últimas 12 semanas. Se actualiza solo cada día." width="100%"/>
+
+<br/><br/>
+
+<a id="stack"></a>
+<img src="assets/section-stack.svg" alt="05 · Stack técnico" width="100%"/>
+
+<img src="assets/stack.svg" alt="Lenguajes: Java 25, Python, JavaScript, TypeScript, SQL, C#. Backend: Spring Boot, JPA, JDBC, FastAPI, Express, APIs REST, Maven, Gradle, JWT. Datos: MySQL, PostgreSQL, JSON. Frontend: HTML5, CSS3, Grid, Flexbox, DOM, diseño responsive, React, Electron. Automatización e IA: n8n, Google Gemini, Telegram Bot API, Gmail API. Entorno: Git, GitHub, Docker, Linux, Bash, Postman, VS Code, IntelliJ. En formación: modelado relacional, Scrum y microservicios." width="100%"/>
 
 <br/><br/>
 
 <a id="metodo"></a>
-<img src="assets/section-metodo.svg" alt="05 · Cómo trabajo" width="100%"/>
+<img src="assets/section-metodo.svg" alt="06 · Cómo trabajo" width="100%"/>
 
 <img src="assets/method.svg" alt="Diagnóstico antes que parche · Commits atómicos · README que explica la decisión · Nativo antes que dependencia" width="100%"/>
 
 <br/><br/>
 
 <a id="contacto"></a>
-<img src="assets/section-contacto.svg" alt="06 · Contacto" width="100%"/>
+<img src="assets/section-contacto.svg" alt="07 · Contacto" width="100%"/>
 
 <div align="center">
 
