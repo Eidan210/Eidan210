@@ -7,9 +7,9 @@ Reemplaza la decoración de los SVG del tema oscuro por una versión más fina:
   - Nieve acumulada con carámbanos sobre las tarjetas y los títulos.
   - Pino y regalo junto a la mascota del banner.
 
-Todo se anima con CSS dentro del SVG y se detiene si el sistema pide
-movimiento reducido (prefers-reduced-motion). Se puede volver a ejecutar:
-primero quita lo que puso la vez anterior.
+Todo se anima con CSS dentro del SVG, también con el ajuste de movimiento
+reducido del sistema activado, igual que la mascota. Se puede volver a
+ejecutar: primero quita lo que puso la vez anterior.
 
 Uso:
   python scripts/navidad.py assets/*.svg
@@ -41,7 +41,6 @@ CSS = (
     ".nv-r{animation:nv-spin linear infinite;transform-box:fill-box;transform-origin:center}"
     ".nv-b{animation:nv-tw 2.4s ease-in-out infinite}"
     ".nv-g{animation:nv-glow 2.4s ease-in-out infinite}"
-    "@media (prefers-reduced-motion:reduce){.nv-f,.nv-w,.nv-r,.nv-b,.nv-g{animation-play-state:paused}}"
 )
 
 # ---------- utilidades de fotograma fijo (para vistas previas) ----------
