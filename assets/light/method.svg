@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" width="100%" role="img" aria-label="Diagnóstico antes que parche · Commits atómicos · README que explica la decisión · Nativo antes que dependencia">
+<style>.mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }</style>
+<rect width="900" height="226" rx="12" fill="#F6F8FA"/>
+<rect x="12" y="22" width="432" height="86" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="26" y="13" width="229.5" height="18" fill="#F6F8FA"/><text x="34" y="26.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">Diagnóstico antes que parche</text>
+<text x="30" y="60" class="mono" font-size="12.5" fill="#24292F">Reproduzco el fallo, aíslo la causa y</text>
+<text x="30" y="82" class="mono" font-size="12.5" fill="#24292F">corrijo el origen, no el síntoma.</text>
+<rect x="456" y="22" width="432" height="86" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="470" y="13" width="138" height="18" fill="#F6F8FA"/><text x="478" y="26.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">Commits atómicos</text>
+<text x="474" y="60" class="mono" font-size="12.5" fill="#24292F">Conventional Commits e historial legible,</text>
+<text x="474" y="82" class="mono" font-size="12.5" fill="#24292F">no un volcado de cambios al final.</text>
+<rect x="12" y="128" width="432" height="86" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="26" y="119" width="244.75" height="18" fill="#F6F8FA"/><text x="34" y="132.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">README que explica la decisión</text>
+<text x="30" y="166" class="mono" font-size="12.5" fill="#24292F">Documento por qué se hizo así,</text>
+<text x="30" y="188" class="mono" font-size="12.5" fill="#24292F">no solo cómo se instala.</text>
+<rect x="456" y="128" width="432" height="86" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="470" y="119" width="229.5" height="18" fill="#F6F8FA"/><text x="478" y="132.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">Nativo antes que dependencia</text>
+<text x="474" y="166" class="mono" font-size="12.5" fill="#24292F">Mido lo que cuesta mantener algo</text>
+<text x="474" y="188" class="mono" font-size="12.5" fill="#24292F">antes de instalarlo.</text>
+</svg>

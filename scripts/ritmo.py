@@ -5,6 +5,8 @@ Uso:
   python scripts/ritmo.py --user Eidan210 --out ritmo.svg          # lee la API de GitHub (GITHUB_TOKEN)
   python scripts/ritmo.py --json contrib.json --out ritmo.svg      # lee [{"date": "AAAA-MM-DD", "count": N}, ...]
 
+Además de ritmo.svg (modo oscuro) escribe ritmo-light.svg (modo claro) en la misma carpeta.
+
 Solo usa la librería estándar de Python.
 """
 import argparse
@@ -13,6 +15,9 @@ import json
 import os
 import sys
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from theme import to_light  # noqa: E402
 
 # Paleta del README
 BG, PANEL, LINE = "#141413", "#1C1B1A", "#2E2A27"
@@ -101,7 +106,7 @@ def build(days):
 
     # encabezado
     a(f'<text x="30" y="44" class="mono" font-size="20" font-weight="700" fill="{TEXT}">'
-      f'<tspan fill="{ACCENT}">❯</tspan> La constancia también deja huella.</text>')
+      f'<tspan fill="{ACCENT}">❯</tspan> La consistencia siempre vence, dale tiempo.</text>')
     a(f'<text x="30" y="68" class="mono" font-size="12" fill="{MUTED}">'
       f'{fmt(first)} — {fmt(last)} · calendario público de contribuciones de GitHub</text>')
 
@@ -200,9 +205,12 @@ def main():
     if len(days) < 300:
         sys.exit(f"Datos incompletos: solo {len(days)} días")
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as f:
-        f.write(build(days))
-    print(f"{args.out} generado con {len(days)} días")
+    svg = build(days)
+    root, ext = os.path.splitext(args.out)
+    for path, content in ((args.out, svg), (f"{root}-light{ext}", to_light(svg))):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(content)
+        print(f"{path} generado con {len(days)} días")
 
 
 if __name__ == "__main__":

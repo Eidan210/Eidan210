@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 214" width="100%" role="img" aria-label="Qué hago: APIs y aplicaciones de punta a punta con Java, Python y JavaScript, y automatización con n8n. Cómo aprendo: No vengo de una carrera de sistemas: en Campuslands cada módulo se aprueba entregando software. Qué busco: Mi primer rol como desarrollador junior, aportando desde el primer sprint y creciendo con el equipo. Ahora profundizo en Spring Boot, Spring Security, microservicios, Docker y Scrum.">
+<style>.mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }</style>
+<rect width="900" height="214" rx="12" fill="#F6F8FA"/>
+<rect x="12" y="22" width="284" height="128" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="26" y="13" width="77" height="18" fill="#F6F8FA"/><text x="34" y="26.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">Qué hago</text>
+<text x="30" y="56" class="mono" font-size="12.5" fill="#24292F">APIs y aplicaciones de punta a</text>
+<text x="30" y="78" class="mono" font-size="12.5" fill="#24292F">punta con Java, Python y</text>
+<text x="30" y="100" class="mono" font-size="12.5" fill="#24292F">JavaScript, y automatización con</text>
+<text x="30" y="122" class="mono" font-size="12.5" fill="#24292F">n8n.</text>
+<rect x="308" y="22" width="284" height="128" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="322" y="13" width="107.5" height="18" fill="#F6F8FA"/><text x="330" y="26.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">Cómo aprendo</text>
+<text x="326" y="56" class="mono" font-size="12.5" fill="#24292F">No vengo de una carrera de</text>
+<text x="326" y="78" class="mono" font-size="12.5" fill="#24292F">sistemas: en Campuslands cada</text>
+<text x="326" y="100" class="mono" font-size="12.5" fill="#24292F">módulo se aprueba entregando</text>
+<text x="326" y="122" class="mono" font-size="12.5" fill="#24292F">software.</text>
+<rect x="604" y="22" width="284" height="128" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="618" y="13" width="84.625" height="18" fill="#F6F8FA"/><text x="626" y="26.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">Qué busco</text>
+<text x="622" y="56" class="mono" font-size="12.5" fill="#24292F">Mi primer rol como desarrollador</text>
+<text x="622" y="78" class="mono" font-size="12.5" fill="#24292F">junior, aportando desde el primer</text>
+<text x="622" y="100" class="mono" font-size="12.5" fill="#24292F">sprint y creciendo con el equipo.</text>
+<text x="24" y="188" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">❯ Ahora profundizo en</text>
+<rect x="212" y="171" width="100.52" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+<text x="262.26" y="188.5" class="mono" font-size="12" fill="#1F2328" text-anchor="middle">Spring Boot</text>
+<rect x="320.52" y="171" width="129.8" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+<text x="385.42" y="188.5" class="mono" font-size="12" fill="#1F2328" text-anchor="middle">Spring Security</text>
+<rect x="458.32" y="171" width="122.48" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+<text x="519.56" y="188.5" class="mono" font-size="12" fill="#1F2328" text-anchor="middle">Microservicios</text>
+<rect x="588.8" y="171" width="63.92" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+<text x="620.76" y="188.5" class="mono" font-size="12" fill="#1F2328" text-anchor="middle">Docker</text>
+<rect x="660.72" y="171" width="56.6" height="26" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+<text x="689.02" y="188.5" class="mono" font-size="12" fill="#1F2328" text-anchor="middle">Scrum</text>
+</svg>

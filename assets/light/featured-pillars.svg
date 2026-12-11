@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 126" width="100%" role="img" aria-label="Problema: La primera criba manual de cientos de CVs consume días. Solución: Extracción, evaluación con IA y notificación automática. Criterio: Los descartados quedan con su motivo; decide una persona.">
+<style>.mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }</style>
+<rect width="900" height="126" rx="12" fill="#F6F8FA"/>
+<rect x="12" y="20" width="284" height="94" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="26" y="11" width="77" height="18" fill="#F6F8FA"/><text x="34" y="24.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">Problema</text>
+<text x="30" y="52" class="mono" font-size="12.5" fill="#24292F">La primera criba manual</text>
+<text x="30" y="74" class="mono" font-size="12.5" fill="#24292F">de cientos de CVs</text>
+<text x="30" y="96" class="mono" font-size="12.5" fill="#24292F">consume días.</text>
+<rect x="308" y="20" width="284" height="94" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="322" y="11" width="77" height="18" fill="#F6F8FA"/><text x="330" y="24.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">Solución</text>
+<text x="326" y="52" class="mono" font-size="12.5" fill="#24292F">Extracción, evaluación</text>
+<text x="326" y="74" class="mono" font-size="12.5" fill="#24292F">con IA y notificación</text>
+<text x="326" y="96" class="mono" font-size="12.5" fill="#24292F">automática.</text>
+<rect x="604" y="20" width="284" height="94" rx="10" fill="#F6F8FA" stroke="#D97757" stroke-width="1.2"/><rect x="618" y="11" width="77" height="18" fill="#F6F8FA"/><text x="626" y="24.5" class="mono" font-size="12.5" fill="#BC5A35" font-weight="700">Criterio</text>
+<text x="622" y="52" class="mono" font-size="12.5" fill="#24292F">Los descartados quedan</text>
+<text x="622" y="74" class="mono" font-size="12.5" fill="#24292F">con su motivo; decide</text>
+<text x="622" y="96" class="mono" font-size="12.5" fill="#24292F">una persona.</text>
+</svg>
