@@ -25,7 +25,12 @@ SHAPE = {
     "#2E2A27": "#D0D7DE",
     "#4A4540": "#AFB8C1",
     "#6B645D": "#8C959F",
-    "#F4F3EE": "#D8DEE4",  # nieve y detalles claros
+    "#F4F3EE": "#D8DEE4",  # detalles claros
+    # decoración navideña (scripts/navidad.py)
+    "#EEF2F7": "#9FB3C8",  # copos de nieve
+    "#F1F5F9": "#DCE6F0",  # nieve acumulada
+    "#D5DFEA": "#AFC0D1",  # borde de la nieve acumulada
+    "#CFE0EE": "#B6CADC",  # carámbanos
     "#E5E2DC": "#D8DEE4",
     "#A8A29E": "#8C959F",
     "#8A847D": "#8C959F",
