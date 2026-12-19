@@ -1,0 +1,457 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="100%" role="img" aria-label="Ritmo de construcción: 705 contribuciones entre el 14/12/2025 y el 19/12/2026, 85 días activos, mejor día 105 contribuciones, racha más larga 15 días.">
+<style>.mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }</style>
+<rect width="900" height="470" rx="12" fill="#141413"/>
+<rect x="6" y="6" width="888" height="458" rx="10" fill="#1C1B1A" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="30" y="44" class="mono" font-size="20" font-weight="700" fill="#F4F3EE"><tspan fill="#D97757">❯</tspan> La consistencia siempre vence, dale tiempo.</text>
+<text x="30" y="68" class="mono" font-size="12" fill="#8A847D">14/12/2025 — 19/12/2026 · calendario público de contribuciones de GitHub</text>
+<rect x="30.0" y="86" width="201.0" height="58" rx="8" fill="#141413" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="46.0" y="114" class="mono" font-size="21" font-weight="700" fill="#D97757">705</text>
+<text x="46.0" y="133" class="mono" font-size="11.5" fill="#A8A29E">contribuciones</text>
+<rect x="243.0" y="86" width="201.0" height="58" rx="8" fill="#141413" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="259.0" y="114" class="mono" font-size="21" font-weight="700" fill="#D97757">85</text>
+<text x="259.0" y="133" class="mono" font-size="11.5" fill="#A8A29E">días activos</text>
+<rect x="456.0" y="86" width="201.0" height="58" rx="8" fill="#141413" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="472.0" y="114" class="mono" font-size="21" font-weight="700" fill="#D97757">105</text>
+<text x="472.0" y="133" class="mono" font-size="11.5" fill="#A8A29E">mejor día · 11/12</text>
+<rect x="669.0" y="86" width="201.0" height="58" rx="8" fill="#141413" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="685.0" y="114" class="mono" font-size="21" font-weight="700" fill="#D97757">15 días</text>
+<text x="685.0" y="133" class="mono" font-size="11.5" fill="#A8A29E">racha más larga</text>
+<text x="72.0" y="177" class="mono" font-size="10.5" fill="#8A847D">DIC</text>
+<text x="102.0" y="177" class="mono" font-size="10.5" fill="#8A847D">ENE</text>
+<text x="177.0" y="177" class="mono" font-size="10.5" fill="#8A847D">FEB</text>
+<text x="237.0" y="177" class="mono" font-size="10.5" fill="#8A847D">MAR</text>
+<text x="297.0" y="177" class="mono" font-size="10.5" fill="#8A847D">ABR</text>
+<text x="357.0" y="177" class="mono" font-size="10.5" fill="#8A847D">MAY</text>
+<text x="432.0" y="177" class="mono" font-size="10.5" fill="#8A847D">JUN</text>
+<text x="492.0" y="177" class="mono" font-size="10.5" fill="#8A847D">JUL</text>
+<text x="552.0" y="177" class="mono" font-size="10.5" fill="#8A847D">AGO</text>
+<text x="627.0" y="177" class="mono" font-size="10.5" fill="#8A847D">SEP</text>
+<text x="687.0" y="177" class="mono" font-size="10.5" fill="#8A847D">OCT</text>
+<text x="762.0" y="177" class="mono" font-size="10.5" fill="#8A847D">NOV</text>
+<text x="822.0" y="177" class="mono" font-size="10.5" fill="#8A847D">DIC</text>
+<text x="42" y="211" class="mono" font-size="10.5" fill="#8A847D">Lun</text>
+<text x="42" y="241" class="mono" font-size="10.5" fill="#8A847D">Mié</text>
+<text x="42" y="271" class="mono" font-size="10.5" fill="#8A847D">Vie</text>
+<rect x="72" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>14/12/2025: 0 contribuciones</title></rect>
+<rect x="72" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>15/12/2025: 0 contribuciones</title></rect>
+<rect x="72" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>16/12/2025: 0 contribuciones</title></rect>
+<rect x="72" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>17/12/2025: 0 contribuciones</title></rect>
+<rect x="72" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>18/12/2025: 0 contribuciones</title></rect>
+<rect x="72" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>19/12/2025: 0 contribuciones</title></rect>
+<rect x="72" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>20/12/2025: 0 contribuciones</title></rect>
+<rect x="87" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>21/12/2025: 0 contribuciones</title></rect>
+<rect x="87" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>22/12/2025: 0 contribuciones</title></rect>
+<rect x="87" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>23/12/2025: 0 contribuciones</title></rect>
+<rect x="87" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>24/12/2025: 0 contribuciones</title></rect>
+<rect x="87" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>25/12/2025: 0 contribuciones</title></rect>
+<rect x="87" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>26/12/2025: 0 contribuciones</title></rect>
+<rect x="87" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>27/12/2025: 0 contribuciones</title></rect>
+<rect x="102" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>28/12/2025: 0 contribuciones</title></rect>
+<rect x="102" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>29/12/2025: 0 contribuciones</title></rect>
+<rect x="102" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>30/12/2025: 0 contribuciones</title></rect>
+<rect x="102" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>31/12/2025: 0 contribuciones</title></rect>
+<rect x="102" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>01/01/2026: 0 contribuciones</title></rect>
+<rect x="102" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>02/01/2026: 0 contribuciones</title></rect>
+<rect x="102" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>03/01/2026: 0 contribuciones</title></rect>
+<rect x="117" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>04/01/2026: 0 contribuciones</title></rect>
+<rect x="117" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>05/01/2026: 0 contribuciones</title></rect>
+<rect x="117" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>06/01/2026: 0 contribuciones</title></rect>
+<rect x="117" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>07/01/2026: 0 contribuciones</title></rect>
+<rect x="117" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>08/01/2026: 0 contribuciones</title></rect>
+<rect x="117" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>09/01/2026: 0 contribuciones</title></rect>
+<rect x="117" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>10/01/2026: 0 contribuciones</title></rect>
+<rect x="132" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>11/01/2026: 0 contribuciones</title></rect>
+<rect x="132" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>12/01/2026: 0 contribuciones</title></rect>
+<rect x="132" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>13/01/2026: 0 contribuciones</title></rect>
+<rect x="132" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>14/01/2026: 0 contribuciones</title></rect>
+<rect x="132" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>15/01/2026: 0 contribuciones</title></rect>
+<rect x="132" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>16/01/2026: 0 contribuciones</title></rect>
+<rect x="132" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>17/01/2026: 0 contribuciones</title></rect>
+<rect x="147" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>18/01/2026: 0 contribuciones</title></rect>
+<rect x="147" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>19/01/2026: 0 contribuciones</title></rect>
+<rect x="147" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>20/01/2026: 0 contribuciones</title></rect>
+<rect x="147" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>21/01/2026: 0 contribuciones</title></rect>
+<rect x="147" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>22/01/2026: 0 contribuciones</title></rect>
+<rect x="147" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>23/01/2026: 0 contribuciones</title></rect>
+<rect x="147" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>24/01/2026: 0 contribuciones</title></rect>
+<rect x="162" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>25/01/2026: 0 contribuciones</title></rect>
+<rect x="162" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>26/01/2026: 0 contribuciones</title></rect>
+<rect x="162" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>27/01/2026: 0 contribuciones</title></rect>
+<rect x="162" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>28/01/2026: 0 contribuciones</title></rect>
+<rect x="162" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>29/01/2026: 0 contribuciones</title></rect>
+<rect x="162" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>30/01/2026: 0 contribuciones</title></rect>
+<rect x="162" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>31/01/2026: 0 contribuciones</title></rect>
+<rect x="177" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>01/02/2026: 0 contribuciones</title></rect>
+<rect x="177" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>02/02/2026: 0 contribuciones</title></rect>
+<rect x="177" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>03/02/2026: 0 contribuciones</title></rect>
+<rect x="177" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>04/02/2026: 0 contribuciones</title></rect>
+<rect x="177" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>05/02/2026: 0 contribuciones</title></rect>
+<rect x="177" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>06/02/2026: 0 contribuciones</title></rect>
+<rect x="177" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>07/02/2026: 0 contribuciones</title></rect>
+<rect x="192" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>08/02/2026: 0 contribuciones</title></rect>
+<rect x="192" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>09/02/2026: 0 contribuciones</title></rect>
+<rect x="192" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>10/02/2026: 0 contribuciones</title></rect>
+<rect x="192" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>11/02/2026: 0 contribuciones</title></rect>
+<rect x="192" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>12/02/2026: 0 contribuciones</title></rect>
+<rect x="192" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>13/02/2026: 0 contribuciones</title></rect>
+<rect x="192" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>14/02/2026: 0 contribuciones</title></rect>
+<rect x="207" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>15/02/2026: 0 contribuciones</title></rect>
+<rect x="207" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>16/02/2026: 0 contribuciones</title></rect>
+<rect x="207" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>17/02/2026: 0 contribuciones</title></rect>
+<rect x="207" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>18/02/2026: 0 contribuciones</title></rect>
+<rect x="207" y="246" width="12" height="12" rx="2.5" fill="#4A2E24"><title>19/02/2026: 1 contribuciones</title></rect>
+<rect x="207" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>20/02/2026: 0 contribuciones</title></rect>
+<rect x="207" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>21/02/2026: 0 contribuciones</title></rect>
+<rect x="222" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>22/02/2026: 0 contribuciones</title></rect>
+<rect x="222" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>23/02/2026: 0 contribuciones</title></rect>
+<rect x="222" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>24/02/2026: 0 contribuciones</title></rect>
+<rect x="222" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>25/02/2026: 0 contribuciones</title></rect>
+<rect x="222" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>26/02/2026: 0 contribuciones</title></rect>
+<rect x="222" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>27/02/2026: 0 contribuciones</title></rect>
+<rect x="222" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>28/02/2026: 0 contribuciones</title></rect>
+<rect x="237" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>01/03/2026: 0 contribuciones</title></rect>
+<rect x="237" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>02/03/2026: 0 contribuciones</title></rect>
+<rect x="237" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>03/03/2026: 0 contribuciones</title></rect>
+<rect x="237" y="231" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>04/03/2026: 3 contribuciones</title></rect>
+<rect x="237" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>05/03/2026: 0 contribuciones</title></rect>
+<rect x="237" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>06/03/2026: 0 contribuciones</title></rect>
+<rect x="237" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>07/03/2026: 0 contribuciones</title></rect>
+<rect x="252" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>08/03/2026: 0 contribuciones</title></rect>
+<rect x="252" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>09/03/2026: 0 contribuciones</title></rect>
+<rect x="252" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>10/03/2026: 0 contribuciones</title></rect>
+<rect x="252" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>11/03/2026: 0 contribuciones</title></rect>
+<rect x="252" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>12/03/2026: 0 contribuciones</title></rect>
+<rect x="252" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>13/03/2026: 0 contribuciones</title></rect>
+<rect x="252" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>14/03/2026: 0 contribuciones</title></rect>
+<rect x="267" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>15/03/2026: 0 contribuciones</title></rect>
+<rect x="267" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>16/03/2026: 0 contribuciones</title></rect>
+<rect x="267" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>17/03/2026: 0 contribuciones</title></rect>
+<rect x="267" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>18/03/2026: 0 contribuciones</title></rect>
+<rect x="267" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>19/03/2026: 0 contribuciones</title></rect>
+<rect x="267" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>20/03/2026: 0 contribuciones</title></rect>
+<rect x="267" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>21/03/2026: 0 contribuciones</title></rect>
+<rect x="282" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>22/03/2026: 0 contribuciones</title></rect>
+<rect x="282" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>23/03/2026: 0 contribuciones</title></rect>
+<rect x="282" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>24/03/2026: 0 contribuciones</title></rect>
+<rect x="282" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>25/03/2026: 0 contribuciones</title></rect>
+<rect x="282" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>26/03/2026: 0 contribuciones</title></rect>
+<rect x="282" y="261" width="12" height="12" rx="2.5" fill="#4A2E24"><title>27/03/2026: 2 contribuciones</title></rect>
+<rect x="282" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>28/03/2026: 0 contribuciones</title></rect>
+<rect x="297" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>29/03/2026: 0 contribuciones</title></rect>
+<rect x="297" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>30/03/2026: 0 contribuciones</title></rect>
+<rect x="297" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>31/03/2026: 0 contribuciones</title></rect>
+<rect x="297" y="231" width="12" height="12" rx="2.5" fill="#4A2E24"><title>01/04/2026: 2 contribuciones</title></rect>
+<rect x="297" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>02/04/2026: 0 contribuciones</title></rect>
+<rect x="297" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>03/04/2026: 0 contribuciones</title></rect>
+<rect x="297" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>04/04/2026: 0 contribuciones</title></rect>
+<rect x="312" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>05/04/2026: 0 contribuciones</title></rect>
+<rect x="312" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>06/04/2026: 0 contribuciones</title></rect>
+<rect x="312" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>07/04/2026: 0 contribuciones</title></rect>
+<rect x="312" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>08/04/2026: 0 contribuciones</title></rect>
+<rect x="312" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>09/04/2026: 0 contribuciones</title></rect>
+<rect x="312" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>10/04/2026: 0 contribuciones</title></rect>
+<rect x="312" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>11/04/2026: 0 contribuciones</title></rect>
+<rect x="327" y="186" width="12" height="12" rx="2.5" fill="#4A2E24"><title>12/04/2026: 2 contribuciones</title></rect>
+<rect x="327" y="201" width="12" height="12" rx="2.5" fill="#D97757"><title>13/04/2026: 11 contribuciones</title></rect>
+<rect x="327" y="216" width="12" height="12" rx="2.5" fill="#B05A3C"><title>14/04/2026: 7 contribuciones</title></rect>
+<rect x="327" y="231" width="12" height="12" rx="2.5" fill="#D97757"><title>15/04/2026: 53 contribuciones</title></rect>
+<rect x="327" y="246" width="12" height="12" rx="2.5" fill="#4A2E24"><title>16/04/2026: 1 contribuciones</title></rect>
+<rect x="327" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>17/04/2026: 0 contribuciones</title></rect>
+<rect x="327" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>18/04/2026: 0 contribuciones</title></rect>
+<rect x="342" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>19/04/2026: 0 contribuciones</title></rect>
+<rect x="342" y="201" width="12" height="12" rx="2.5" fill="#4A2E24"><title>20/04/2026: 1 contribuciones</title></rect>
+<rect x="342" y="216" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>21/04/2026: 3 contribuciones</title></rect>
+<rect x="342" y="231" width="12" height="12" rx="2.5" fill="#B05A3C"><title>22/04/2026: 5 contribuciones</title></rect>
+<rect x="342" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>23/04/2026: 0 contribuciones</title></rect>
+<rect x="342" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>24/04/2026: 0 contribuciones</title></rect>
+<rect x="342" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>25/04/2026: 0 contribuciones</title></rect>
+<rect x="357" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>26/04/2026: 0 contribuciones</title></rect>
+<rect x="357" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>27/04/2026: 0 contribuciones</title></rect>
+<rect x="357" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>28/04/2026: 0 contribuciones</title></rect>
+<rect x="357" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>29/04/2026: 0 contribuciones</title></rect>
+<rect x="357" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>30/04/2026: 0 contribuciones</title></rect>
+<rect x="357" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>01/05/2026: 0 contribuciones</title></rect>
+<rect x="357" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>02/05/2026: 0 contribuciones</title></rect>
+<rect x="372" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>03/05/2026: 0 contribuciones</title></rect>
+<rect x="372" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>04/05/2026: 0 contribuciones</title></rect>
+<rect x="372" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>05/05/2026: 0 contribuciones</title></rect>
+<rect x="372" y="231" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>06/05/2026: 3 contribuciones</title></rect>
+<rect x="372" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>07/05/2026: 0 contribuciones</title></rect>
+<rect x="372" y="261" width="12" height="12" rx="2.5" fill="#B05A3C"><title>08/05/2026: 4 contribuciones</title></rect>
+<rect x="372" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>09/05/2026: 0 contribuciones</title></rect>
+<rect x="387" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>10/05/2026: 0 contribuciones</title></rect>
+<rect x="387" y="201" width="12" height="12" rx="2.5" fill="#B05A3C"><title>11/05/2026: 7 contribuciones</title></rect>
+<rect x="387" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>12/05/2026: 0 contribuciones</title></rect>
+<rect x="387" y="231" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>13/05/2026: 3 contribuciones</title></rect>
+<rect x="387" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>14/05/2026: 0 contribuciones</title></rect>
+<rect x="387" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>15/05/2026: 0 contribuciones</title></rect>
+<rect x="387" y="276" width="12" height="12" rx="2.5" fill="#D97757"><title>16/05/2026: 28 contribuciones</title></rect>
+<rect x="402" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>17/05/2026: 0 contribuciones</title></rect>
+<rect x="402" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>18/05/2026: 0 contribuciones</title></rect>
+<rect x="402" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>19/05/2026: 0 contribuciones</title></rect>
+<rect x="402" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>20/05/2026: 0 contribuciones</title></rect>
+<rect x="402" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>21/05/2026: 0 contribuciones</title></rect>
+<rect x="402" y="261" width="12" height="12" rx="2.5" fill="#4A2E24"><title>22/05/2026: 2 contribuciones</title></rect>
+<rect x="402" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>23/05/2026: 0 contribuciones</title></rect>
+<rect x="417" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>24/05/2026: 0 contribuciones</title></rect>
+<rect x="417" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>25/05/2026: 0 contribuciones</title></rect>
+<rect x="417" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>26/05/2026: 0 contribuciones</title></rect>
+<rect x="417" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>27/05/2026: 0 contribuciones</title></rect>
+<rect x="417" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>28/05/2026: 0 contribuciones</title></rect>
+<rect x="417" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>29/05/2026: 0 contribuciones</title></rect>
+<rect x="417" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>30/05/2026: 0 contribuciones</title></rect>
+<rect x="432" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>31/05/2026: 0 contribuciones</title></rect>
+<rect x="432" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>01/06/2026: 0 contribuciones</title></rect>
+<rect x="432" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>02/06/2026: 0 contribuciones</title></rect>
+<rect x="432" y="231" width="12" height="12" rx="2.5" fill="#B05A3C"><title>03/06/2026: 5 contribuciones</title></rect>
+<rect x="432" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>04/06/2026: 0 contribuciones</title></rect>
+<rect x="432" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>05/06/2026: 0 contribuciones</title></rect>
+<rect x="432" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>06/06/2026: 0 contribuciones</title></rect>
+<rect x="447" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>07/06/2026: 0 contribuciones</title></rect>
+<rect x="447" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>08/06/2026: 0 contribuciones</title></rect>
+<rect x="447" y="216" width="12" height="12" rx="2.5" fill="#B05A3C"><title>09/06/2026: 4 contribuciones</title></rect>
+<rect x="447" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>10/06/2026: 0 contribuciones</title></rect>
+<rect x="447" y="246" width="12" height="12" rx="2.5" fill="#B05A3C"><title>11/06/2026: 7 contribuciones</title></rect>
+<rect x="447" y="261" width="12" height="12" rx="2.5" fill="#4A2E24"><title>12/06/2026: 1 contribuciones</title></rect>
+<rect x="447" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>13/06/2026: 0 contribuciones</title></rect>
+<rect x="462" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>14/06/2026: 0 contribuciones</title></rect>
+<rect x="462" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>15/06/2026: 0 contribuciones</title></rect>
+<rect x="462" y="216" width="12" height="12" rx="2.5" fill="#4A2E24"><title>16/06/2026: 1 contribuciones</title></rect>
+<rect x="462" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>17/06/2026: 0 contribuciones</title></rect>
+<rect x="462" y="246" width="12" height="12" rx="2.5" fill="#B05A3C"><title>18/06/2026: 7 contribuciones</title></rect>
+<rect x="462" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>19/06/2026: 0 contribuciones</title></rect>
+<rect x="462" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>20/06/2026: 0 contribuciones</title></rect>
+<rect x="477" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>21/06/2026: 0 contribuciones</title></rect>
+<rect x="477" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>22/06/2026: 0 contribuciones</title></rect>
+<rect x="477" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>23/06/2026: 0 contribuciones</title></rect>
+<rect x="477" y="231" width="12" height="12" rx="2.5" fill="#B05A3C"><title>24/06/2026: 5 contribuciones</title></rect>
+<rect x="477" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>25/06/2026: 0 contribuciones</title></rect>
+<rect x="477" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>26/06/2026: 0 contribuciones</title></rect>
+<rect x="477" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>27/06/2026: 0 contribuciones</title></rect>
+<rect x="492" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>28/06/2026: 0 contribuciones</title></rect>
+<rect x="492" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>29/06/2026: 0 contribuciones</title></rect>
+<rect x="492" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>30/06/2026: 0 contribuciones</title></rect>
+<rect x="492" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>01/07/2026: 0 contribuciones</title></rect>
+<rect x="492" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>02/07/2026: 0 contribuciones</title></rect>
+<rect x="492" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>03/07/2026: 0 contribuciones</title></rect>
+<rect x="492" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>04/07/2026: 0 contribuciones</title></rect>
+<rect x="507" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>05/07/2026: 0 contribuciones</title></rect>
+<rect x="507" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>06/07/2026: 0 contribuciones</title></rect>
+<rect x="507" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>07/07/2026: 0 contribuciones</title></rect>
+<rect x="507" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>08/07/2026: 0 contribuciones</title></rect>
+<rect x="507" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>09/07/2026: 0 contribuciones</title></rect>
+<rect x="507" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>10/07/2026: 0 contribuciones</title></rect>
+<rect x="507" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>11/07/2026: 0 contribuciones</title></rect>
+<rect x="522" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>12/07/2026: 0 contribuciones</title></rect>
+<rect x="522" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>13/07/2026: 0 contribuciones</title></rect>
+<rect x="522" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>14/07/2026: 0 contribuciones</title></rect>
+<rect x="522" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>15/07/2026: 0 contribuciones</title></rect>
+<rect x="522" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>16/07/2026: 0 contribuciones</title></rect>
+<rect x="522" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>17/07/2026: 0 contribuciones</title></rect>
+<rect x="522" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>18/07/2026: 0 contribuciones</title></rect>
+<rect x="537" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>19/07/2026: 0 contribuciones</title></rect>
+<rect x="537" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>20/07/2026: 0 contribuciones</title></rect>
+<rect x="537" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>21/07/2026: 0 contribuciones</title></rect>
+<rect x="537" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>22/07/2026: 0 contribuciones</title></rect>
+<rect x="537" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>23/07/2026: 0 contribuciones</title></rect>
+<rect x="537" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>24/07/2026: 0 contribuciones</title></rect>
+<rect x="537" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>25/07/2026: 0 contribuciones</title></rect>
+<rect x="552" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>26/07/2026: 0 contribuciones</title></rect>
+<rect x="552" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>27/07/2026: 0 contribuciones</title></rect>
+<rect x="552" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>28/07/2026: 0 contribuciones</title></rect>
+<rect x="552" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>29/07/2026: 0 contribuciones</title></rect>
+<rect x="552" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>30/07/2026: 0 contribuciones</title></rect>
+<rect x="552" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>31/07/2026: 0 contribuciones</title></rect>
+<rect x="552" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>01/08/2026: 0 contribuciones</title></rect>
+<rect x="567" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>02/08/2026: 0 contribuciones</title></rect>
+<rect x="567" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>03/08/2026: 0 contribuciones</title></rect>
+<rect x="567" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>04/08/2026: 0 contribuciones</title></rect>
+<rect x="567" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>05/08/2026: 0 contribuciones</title></rect>
+<rect x="567" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>06/08/2026: 0 contribuciones</title></rect>
+<rect x="567" y="261" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>07/08/2026: 3 contribuciones</title></rect>
+<rect x="567" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>08/08/2026: 0 contribuciones</title></rect>
+<rect x="582" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>09/08/2026: 0 contribuciones</title></rect>
+<rect x="582" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>10/08/2026: 0 contribuciones</title></rect>
+<rect x="582" y="216" width="12" height="12" rx="2.5" fill="#4A2E24"><title>11/08/2026: 2 contribuciones</title></rect>
+<rect x="582" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>12/08/2026: 0 contribuciones</title></rect>
+<rect x="582" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>13/08/2026: 0 contribuciones</title></rect>
+<rect x="582" y="261" width="12" height="12" rx="2.5" fill="#4A2E24"><title>14/08/2026: 1 contribuciones</title></rect>
+<rect x="582" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>15/08/2026: 0 contribuciones</title></rect>
+<rect x="597" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>16/08/2026: 0 contribuciones</title></rect>
+<rect x="597" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>17/08/2026: 0 contribuciones</title></rect>
+<rect x="597" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>18/08/2026: 0 contribuciones</title></rect>
+<rect x="597" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>19/08/2026: 0 contribuciones</title></rect>
+<rect x="597" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>20/08/2026: 0 contribuciones</title></rect>
+<rect x="597" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>21/08/2026: 0 contribuciones</title></rect>
+<rect x="597" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>22/08/2026: 0 contribuciones</title></rect>
+<rect x="612" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>23/08/2026: 0 contribuciones</title></rect>
+<rect x="612" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>24/08/2026: 0 contribuciones</title></rect>
+<rect x="612" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>25/08/2026: 0 contribuciones</title></rect>
+<rect x="612" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>26/08/2026: 0 contribuciones</title></rect>
+<rect x="612" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>27/08/2026: 0 contribuciones</title></rect>
+<rect x="612" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>28/08/2026: 0 contribuciones</title></rect>
+<rect x="612" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>29/08/2026: 0 contribuciones</title></rect>
+<rect x="627" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>30/08/2026: 0 contribuciones</title></rect>
+<rect x="627" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>31/08/2026: 0 contribuciones</title></rect>
+<rect x="627" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>01/09/2026: 0 contribuciones</title></rect>
+<rect x="627" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>02/09/2026: 0 contribuciones</title></rect>
+<rect x="627" y="246" width="12" height="12" rx="2.5" fill="#D97757"><title>03/09/2026: 15 contribuciones</title></rect>
+<rect x="627" y="261" width="12" height="12" rx="2.5" fill="#D97757"><title>04/09/2026: 46 contribuciones</title></rect>
+<rect x="627" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>05/09/2026: 0 contribuciones</title></rect>
+<rect x="642" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>06/09/2026: 0 contribuciones</title></rect>
+<rect x="642" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>07/09/2026: 0 contribuciones</title></rect>
+<rect x="642" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>08/09/2026: 0 contribuciones</title></rect>
+<rect x="642" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>09/09/2026: 0 contribuciones</title></rect>
+<rect x="642" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>10/09/2026: 0 contribuciones</title></rect>
+<rect x="642" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>11/09/2026: 0 contribuciones</title></rect>
+<rect x="642" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>12/09/2026: 0 contribuciones</title></rect>
+<rect x="657" y="186" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>13/09/2026: 3 contribuciones</title></rect>
+<rect x="657" y="201" width="12" height="12" rx="2.5" fill="#4A2E24"><title>14/09/2026: 1 contribuciones</title></rect>
+<rect x="657" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>15/09/2026: 0 contribuciones</title></rect>
+<rect x="657" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>16/09/2026: 0 contribuciones</title></rect>
+<rect x="657" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>17/09/2026: 0 contribuciones</title></rect>
+<rect x="657" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>18/09/2026: 0 contribuciones</title></rect>
+<rect x="657" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>19/09/2026: 0 contribuciones</title></rect>
+<rect x="672" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>20/09/2026: 0 contribuciones</title></rect>
+<rect x="672" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>21/09/2026: 0 contribuciones</title></rect>
+<rect x="672" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>22/09/2026: 0 contribuciones</title></rect>
+<rect x="672" y="231" width="12" height="12" rx="2.5" fill="#B05A3C"><title>23/09/2026: 4 contribuciones</title></rect>
+<rect x="672" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>24/09/2026: 0 contribuciones</title></rect>
+<rect x="672" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>25/09/2026: 0 contribuciones</title></rect>
+<rect x="672" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>26/09/2026: 0 contribuciones</title></rect>
+<rect x="687" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>27/09/2026: 0 contribuciones</title></rect>
+<rect x="687" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>28/09/2026: 0 contribuciones</title></rect>
+<rect x="687" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>29/09/2026: 0 contribuciones</title></rect>
+<rect x="687" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>30/09/2026: 0 contribuciones</title></rect>
+<rect x="687" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>01/10/2026: 0 contribuciones</title></rect>
+<rect x="687" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>02/10/2026: 0 contribuciones</title></rect>
+<rect x="687" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>03/10/2026: 0 contribuciones</title></rect>
+<rect x="702" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>04/10/2026: 0 contribuciones</title></rect>
+<rect x="702" y="201" width="12" height="12" rx="2.5" fill="#4A2E24"><title>05/10/2026: 1 contribuciones</title></rect>
+<rect x="702" y="216" width="12" height="12" rx="2.5" fill="#D97757"><title>06/10/2026: 32 contribuciones</title></rect>
+<rect x="702" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>07/10/2026: 0 contribuciones</title></rect>
+<rect x="702" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>08/10/2026: 0 contribuciones</title></rect>
+<rect x="702" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>09/10/2026: 0 contribuciones</title></rect>
+<rect x="702" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>10/10/2026: 0 contribuciones</title></rect>
+<rect x="717" y="186" width="12" height="12" rx="2.5" fill="#4A2E24"><title>11/10/2026: 1 contribuciones</title></rect>
+<rect x="717" y="201" width="12" height="12" rx="2.5" fill="#4A2E24"><title>12/10/2026: 2 contribuciones</title></rect>
+<rect x="717" y="216" width="12" height="12" rx="2.5" fill="#D97757"><title>13/10/2026: 29 contribuciones</title></rect>
+<rect x="717" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>14/10/2026: 0 contribuciones</title></rect>
+<rect x="717" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>15/10/2026: 0 contribuciones</title></rect>
+<rect x="717" y="261" width="12" height="12" rx="2.5" fill="#D97757"><title>16/10/2026: 50 contribuciones</title></rect>
+<rect x="717" y="276" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>17/10/2026: 3 contribuciones</title></rect>
+<rect x="732" y="186" width="12" height="12" rx="2.5" fill="#B05A3C"><title>18/10/2026: 4 contribuciones</title></rect>
+<rect x="732" y="201" width="12" height="12" rx="2.5" fill="#B05A3C"><title>19/10/2026: 5 contribuciones</title></rect>
+<rect x="732" y="216" width="12" height="12" rx="2.5" fill="#B05A3C"><title>20/10/2026: 6 contribuciones</title></rect>
+<rect x="732" y="231" width="12" height="12" rx="2.5" fill="#4A2E24"><title>21/10/2026: 2 contribuciones</title></rect>
+<rect x="732" y="246" width="12" height="12" rx="2.5" fill="#4A2E24"><title>22/10/2026: 2 contribuciones</title></rect>
+<rect x="732" y="261" width="12" height="12" rx="2.5" fill="#4A2E24"><title>23/10/2026: 2 contribuciones</title></rect>
+<rect x="732" y="276" width="12" height="12" rx="2.5" fill="#4A2E24"><title>24/10/2026: 2 contribuciones</title></rect>
+<rect x="747" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>25/10/2026: 0 contribuciones</title></rect>
+<rect x="747" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>26/10/2026: 0 contribuciones</title></rect>
+<rect x="747" y="216" width="12" height="12" rx="2.5" fill="#4A2E24"><title>27/10/2026: 1 contribuciones</title></rect>
+<rect x="747" y="231" width="12" height="12" rx="2.5" fill="#4A2E24"><title>28/10/2026: 2 contribuciones</title></rect>
+<rect x="747" y="246" width="12" height="12" rx="2.5" fill="#D97757"><title>29/10/2026: 13 contribuciones</title></rect>
+<rect x="747" y="261" width="12" height="12" rx="2.5" fill="#B05A3C"><title>30/10/2026: 5 contribuciones</title></rect>
+<rect x="747" y="276" width="12" height="12" rx="2.5" fill="#B05A3C"><title>31/10/2026: 7 contribuciones</title></rect>
+<rect x="762" y="186" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>01/11/2026: 3 contribuciones</title></rect>
+<rect x="762" y="201" width="12" height="12" rx="2.5" fill="#B05A3C"><title>02/11/2026: 7 contribuciones</title></rect>
+<rect x="762" y="216" width="12" height="12" rx="2.5" fill="#B05A3C"><title>03/11/2026: 4 contribuciones</title></rect>
+<rect x="762" y="231" width="12" height="12" rx="2.5" fill="#D97757"><title>04/11/2026: 8 contribuciones</title></rect>
+<rect x="762" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>05/11/2026: 0 contribuciones</title></rect>
+<rect x="762" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>06/11/2026: 0 contribuciones</title></rect>
+<rect x="762" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>07/11/2026: 0 contribuciones</title></rect>
+<rect x="777" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>08/11/2026: 0 contribuciones</title></rect>
+<rect x="777" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>09/11/2026: 0 contribuciones</title></rect>
+<rect x="777" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>10/11/2026: 0 contribuciones</title></rect>
+<rect x="777" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>11/11/2026: 0 contribuciones</title></rect>
+<rect x="777" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>12/11/2026: 0 contribuciones</title></rect>
+<rect x="777" y="261" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>13/11/2026: 3 contribuciones</title></rect>
+<rect x="777" y="276" width="12" height="12" rx="2.5" fill="#B05A3C"><title>14/11/2026: 4 contribuciones</title></rect>
+<rect x="792" y="186" width="12" height="12" rx="2.5" fill="#4A2E24"><title>15/11/2026: 2 contribuciones</title></rect>
+<rect x="792" y="201" width="12" height="12" rx="2.5" fill="#4A2E24"><title>16/11/2026: 1 contribuciones</title></rect>
+<rect x="792" y="216" width="12" height="12" rx="2.5" fill="#4A2E24"><title>17/11/2026: 1 contribuciones</title></rect>
+<rect x="792" y="231" width="12" height="12" rx="2.5" fill="#B05A3C"><title>18/11/2026: 6 contribuciones</title></rect>
+<rect x="792" y="246" width="12" height="12" rx="2.5" fill="#B05A3C"><title>19/11/2026: 6 contribuciones</title></rect>
+<rect x="792" y="261" width="12" height="12" rx="2.5" fill="#4A2E24"><title>20/11/2026: 2 contribuciones</title></rect>
+<rect x="792" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>21/11/2026: 0 contribuciones</title></rect>
+<rect x="807" y="186" width="12" height="12" rx="2.5" fill="#B05A3C"><title>22/11/2026: 7 contribuciones</title></rect>
+<rect x="807" y="201" width="12" height="12" rx="2.5" fill="#4A2E24"><title>23/11/2026: 2 contribuciones</title></rect>
+<rect x="807" y="216" width="12" height="12" rx="2.5" fill="#4A2E24"><title>24/11/2026: 2 contribuciones</title></rect>
+<rect x="807" y="231" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>25/11/2026: 3 contribuciones</title></rect>
+<rect x="807" y="246" width="12" height="12" rx="2.5" fill="#4A2E24"><title>26/11/2026: 2 contribuciones</title></rect>
+<rect x="807" y="261" width="12" height="12" rx="2.5" fill="#7A3F2C"><title>27/11/2026: 3 contribuciones</title></rect>
+<rect x="807" y="276" width="12" height="12" rx="2.5" fill="#B05A3C"><title>28/11/2026: 5 contribuciones</title></rect>
+<rect x="822" y="186" width="12" height="12" rx="2.5" fill="#D97757"><title>29/11/2026: 11 contribuciones</title></rect>
+<rect x="822" y="201" width="12" height="12" rx="2.5" fill="#B05A3C"><title>30/11/2026: 4 contribuciones</title></rect>
+<rect x="822" y="216" width="12" height="12" rx="2.5" fill="#D97757"><title>01/12/2026: 19 contribuciones</title></rect>
+<rect x="822" y="231" width="12" height="12" rx="2.5" fill="#D97757"><title>02/12/2026: 19 contribuciones</title></rect>
+<rect x="822" y="246" width="12" height="12" rx="2.5" fill="#D97757"><title>03/12/2026: 13 contribuciones</title></rect>
+<rect x="822" y="261" width="12" height="12" rx="2.5" fill="#D97757"><title>04/12/2026: 8 contribuciones</title></rect>
+<rect x="822" y="276" width="12" height="12" rx="2.5" fill="#B05A3C"><title>05/12/2026: 5 contribuciones</title></rect>
+<rect x="837" y="186" width="12" height="12" rx="2.5" fill="#4A2E24"><title>06/12/2026: 2 contribuciones</title></rect>
+<rect x="837" y="201" width="12" height="12" rx="2.5" fill="#262422"><title>07/12/2026: 0 contribuciones</title></rect>
+<rect x="837" y="216" width="12" height="12" rx="2.5" fill="#262422"><title>08/12/2026: 0 contribuciones</title></rect>
+<rect x="837" y="231" width="12" height="12" rx="2.5" fill="#4A2E24"><title>09/12/2026: 2 contribuciones</title></rect>
+<rect x="837" y="246" width="12" height="12" rx="2.5" fill="#D97757"><title>10/12/2026: 20 contribuciones</title></rect>
+<rect x="837" y="261" width="12" height="12" rx="2.5" fill="#D97757"><title>11/12/2026: 105 contribuciones</title></rect>
+<rect x="835" y="259" width="16" height="16" rx="4" fill="none" stroke="#F4F3EE" stroke-width="1.4"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="837" y="276" width="12" height="12" rx="2.5" fill="#D97757"><title>12/12/2026: 11 contribuciones</title></rect>
+<rect x="852" y="186" width="12" height="12" rx="2.5" fill="#262422"><title>13/12/2026: 0 contribuciones</title></rect>
+<rect x="852" y="201" width="12" height="12" rx="2.5" fill="#4A2E24"><title>14/12/2026: 2 contribuciones</title></rect>
+<rect x="852" y="216" width="12" height="12" rx="2.5" fill="#4A2E24"><title>15/12/2026: 1 contribuciones</title></rect>
+<rect x="852" y="231" width="12" height="12" rx="2.5" fill="#262422"><title>16/12/2026: 0 contribuciones</title></rect>
+<rect x="852" y="246" width="12" height="12" rx="2.5" fill="#262422"><title>17/12/2026: 0 contribuciones</title></rect>
+<rect x="852" y="261" width="12" height="12" rx="2.5" fill="#262422"><title>18/12/2026: 0 contribuciones</title></rect>
+<rect x="852" y="276" width="12" height="12" rx="2.5" fill="#262422"><title>19/12/2026: 0 contribuciones</title></rect>
+<rect x="72" y="303" width="12" height="12" rx="4" fill="none" stroke="#F4F3EE" stroke-width="1.4"/>
+<text x="92" y="313" class="mono" font-size="11" fill="#A8A29E">mejor día</text>
+<text x="702" y="313" class="mono" font-size="11" fill="#8A847D">Menos</text>
+<rect x="746" y="303" width="12" height="12" rx="2.5" fill="#262422"/>
+<rect x="762" y="303" width="12" height="12" rx="2.5" fill="#4A2E24"/>
+<rect x="778" y="303" width="12" height="12" rx="2.5" fill="#7A3F2C"/>
+<rect x="794" y="303" width="12" height="12" rx="2.5" fill="#B05A3C"/>
+<rect x="810" y="303" width="12" height="12" rx="2.5" fill="#D97757"/>
+<text x="830" y="313" class="mono" font-size="11" fill="#8A847D">Más</text>
+<line x1="30" y1="335" x2="870" y2="335" stroke="#2E2A27" stroke-width="1.2"/>
+<text x="30" y="365" class="mono" font-size="11.5" font-weight="700" fill="#D97757" letter-spacing="1.5">PULSO SEMANAL</text>
+<text x="30" y="391" class="mono" font-size="20" font-weight="700" fill="#F4F3EE">12 semanas</text>
+<text x="30" y="413" class="mono" font-size="11" fill="#8A847D">462 contribuciones</text>
+<text x="30" y="431" class="mono" font-size="11" fill="#8A847D">la última semana va en curso</text>
+<rect x="260.3" y="436" width="31.0" height="3" rx="4" fill="#262422"><animate attributeName="height" from="0" to="3" dur="0.9s" begin="0.00s" fill="freeze"/><animate attributeName="y" from="439" to="436" dur="0.9s" begin="0.00s" fill="freeze"/><title>Semana del 27/09: 0 contribuciones</title></rect>
+<text x="275.8" y="429" class="mono" font-size="11" font-weight="700" fill="#8A847D" text-anchor="middle">0</text>
+<text x="275.8" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">27/09</text>
+<rect x="312.0" y="424" width="31.0" height="15" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="15" dur="0.9s" begin="0.08s" fill="freeze"/><animate attributeName="y" from="439" to="424" dur="0.9s" begin="0.08s" fill="freeze"/><title>Semana del 04/10: 33 contribuciones</title></rect>
+<text x="327.5" y="417" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">33</text>
+<text x="327.5" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">04/10</text>
+<rect x="363.7" y="401" width="31.0" height="38" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="38" dur="0.9s" begin="0.16s" fill="freeze"/><animate attributeName="y" from="439" to="401" dur="0.9s" begin="0.16s" fill="freeze"/><title>Semana del 11/10: 85 contribuciones</title></rect>
+<text x="379.2" y="394" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">85</text>
+<text x="379.2" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">11/10</text>
+<rect x="415.3" y="429" width="31.0" height="10" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="10" dur="0.9s" begin="0.24s" fill="freeze"/><animate attributeName="y" from="439" to="429" dur="0.9s" begin="0.24s" fill="freeze"/><title>Semana del 18/10: 23 contribuciones</title></rect>
+<text x="430.8" y="422" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">23</text>
+<text x="430.8" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">18/10</text>
+<rect x="467.0" y="427" width="31.0" height="12" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="12" dur="0.9s" begin="0.32s" fill="freeze"/><animate attributeName="y" from="439" to="427" dur="0.9s" begin="0.32s" fill="freeze"/><title>Semana del 25/10: 28 contribuciones</title></rect>
+<text x="482.5" y="420" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">28</text>
+<text x="482.5" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">25/10</text>
+<rect x="518.7" y="429" width="31.0" height="10" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="10" dur="0.9s" begin="0.40s" fill="freeze"/><animate attributeName="y" from="439" to="429" dur="0.9s" begin="0.40s" fill="freeze"/><title>Semana del 01/11: 22 contribuciones</title></rect>
+<text x="534.2" y="422" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">22</text>
+<text x="534.2" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">01/11</text>
+<rect x="570.3" y="436" width="31.0" height="3" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="3" dur="0.9s" begin="0.48s" fill="freeze"/><animate attributeName="y" from="439" to="436" dur="0.9s" begin="0.48s" fill="freeze"/><title>Semana del 08/11: 7 contribuciones</title></rect>
+<text x="585.8" y="429" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">7</text>
+<text x="585.8" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">08/11</text>
+<rect x="622.0" y="431" width="31.0" height="8" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="8" dur="0.9s" begin="0.56s" fill="freeze"/><animate attributeName="y" from="439" to="431" dur="0.9s" begin="0.56s" fill="freeze"/><title>Semana del 15/11: 18 contribuciones</title></rect>
+<text x="637.5" y="424" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">18</text>
+<text x="637.5" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">15/11</text>
+<rect x="673.7" y="428" width="31.0" height="11" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="11" dur="0.9s" begin="0.64s" fill="freeze"/><animate attributeName="y" from="439" to="428" dur="0.9s" begin="0.64s" fill="freeze"/><title>Semana del 22/11: 24 contribuciones</title></rect>
+<text x="689.2" y="421" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">24</text>
+<text x="689.2" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">22/11</text>
+<rect x="725.3" y="404" width="31.0" height="35" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="35" dur="0.9s" begin="0.72s" fill="freeze"/><animate attributeName="y" from="439" to="404" dur="0.9s" begin="0.72s" fill="freeze"/><title>Semana del 29/11: 79 contribuciones</title></rect>
+<text x="740.8" y="397" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">79</text>
+<text x="740.8" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">29/11</text>
+<rect x="777.0" y="377" width="31.0" height="62" rx="4" fill="#D97757"><animate attributeName="height" from="0" to="62" dur="0.9s" begin="0.80s" fill="freeze"/><animate attributeName="y" from="439" to="377" dur="0.9s" begin="0.80s" fill="freeze"/><title>Semana del 06/12: 140 contribuciones</title></rect>
+<text x="792.5" y="370" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">140</text>
+<text x="792.5" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">06/12</text>
+<rect x="828.7" y="436" width="31.0" height="3" rx="4" fill="#B05A3C"><animate attributeName="height" from="0" to="3" dur="0.9s" begin="0.88s" fill="freeze"/><animate attributeName="y" from="439" to="436" dur="0.9s" begin="0.88s" fill="freeze"/><title>Semana del 13/12: 3 contribuciones</title></rect>
+<text x="844.2" y="429" class="mono" font-size="11" font-weight="700" fill="#F4F3EE" text-anchor="middle">3</text>
+<text x="844.2" y="456" class="mono" font-size="10" fill="#8A847D" text-anchor="middle">13/12</text>
+</svg>
