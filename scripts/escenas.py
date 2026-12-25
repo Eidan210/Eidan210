@@ -370,7 +370,7 @@ FICHAS = {
     "portafolio": ("REACT · TYPESCRIPT", "Portafolio Buddy", "Una mascota guía la visita.", "React · Vite · Tailwind CSS", "santa"),
     "jwt": ("PYTHON · FASTAPI", "Campus API segura", "Solo entras con tu token.", "FastAPI · JWT · Argon2", [("vaquero", "#8A5A38")]),
     "campustech": ("SPRING BOOT · NOTA 98", "CampusTech Hub", "Sin cupo no hay inscripción.", "Java 21 · PostgreSQL · JWT", [("lana", "#D64C3F"), ("mochila", "#EFB43F")]),
-    "notch": ("ELECTRON · C#", "Notch", "La isla del iPhone, en Windows.", "Electron · JavaScript · C#", [("audifonos", "#E8504A")]),
+    "michi": ("ELECTRON · C#", "Michi", "La isla del iPhone, en Windows.", "Electron · JavaScript · C#", [("audifonos", "#E8504A")]),
 }
 
 
@@ -402,7 +402,7 @@ def accion(e, clave):
             caja = rect(x, -28, 25, 28, "#A9774A", 3) + rect(x, -28, 25, 6, "#C89562", 3) + rect(x + 9, -28, 7, 28, "#8A5A38") + txt(str(7 - i), x + 12.5, -8, 15, "#FFF6EA", ancla="m")
             if i < 6: s += g(caja, anim("opacity", D, [(0, 1), (a, 1), (a + .15, .22), (5.5, .22), (5.8, 1), (D, 1)], "lin"))
             else: s += g(caja + rect(x, -28, 25, 28, "#E5534B", 3, ' opacity="0"').replace("/>", ">" + anim("opacity", D, [(0, 0), (2.8, 0), (3, .85), (3.4, 0), (3.8, .85), (4.2, 0), (4.6, .85), (5.2, .85), (5.5, 0), (D, 0)], "lin") + "</rect>"), mueve("translate", D, [(0, (0, 0)), (2.8, (0, 0)), (3, (0, -8)), (3.2, (0, 0)), (3.8, (0, -8)), (4, (0, 0)), (4.6, (0, -8)), (4.8, (0, 0)), (D, (0, 0))]))
-    elif clave == "notch":  # la isla se abre y suena la música
+    elif clave == "michi":  # la isla se abre y suena la música
         s += f'<rect x="0" y="-36" width="64" height="36" rx="18" fill="#05060A" stroke="{c["verde"]}" stroke-width="1.6">{anim("width", D, [(0, 64), (.8, 64), (1.3, 212), (1.45, 204), (4.8, 204), (5.3, 64), (D, 64)])}</rect>'
         s += rect(13, -24, 5, 9, "#4ADE80") + rect(23, -24, 5, 9, "#4ADE80")
         s += "".join(f'<rect x="{39 + i * 5}" y="-22" width="3" height="8" rx="1.5" fill="#4ADE80">{anim("height", .5 + i * .13, [(0, 5), (.25, 18), (.5 + i * .13, 5)])}{anim("y", .5 + i * .13, [(0, -20.5), (.25, -27), (.5 + i * .13, -20.5)])}</rect>' for i in range(4))
